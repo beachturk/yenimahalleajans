@@ -1,0 +1,11 @@
+{
+  "name": "ankara-yerel-haber-siteleri",
+  "private": true,
+  "description": "8 ilçe haber sitesi için bağımsız statik site üreticisi",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node _motor/build.js --tum",
+    "yayin": "node _motor/gunluk-yayin.js --tum",
+    "onizle": "node _motor/onizle.js yenimahalleajans.com"
+  }
+}

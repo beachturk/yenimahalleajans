@@ -1,0 +1,314 @@
+{
+  "domain": "yenimahalleajans.com",
+  "url": "https://www.yenimahalleajans.com",
+  "name": "Yenimahalle Ajans",
+  "kisaAd": "YA",
+  "slogan": "Yenimahalle'nin yerel haber ajansı",
+  "ilce": "Yenimahalle",
+  "il": "Ankara",
+  "ilceDe": "Yenimahalle'de",
+  "ilceDeki": "Yenimahalle'deki",
+  "ilceIn": "Yenimahalle'nin",
+  "adDe": "Yenimahalle Ajans'ta",
+  "karakter": "Ostim sanayisi, teknoloji ve üretimin ilçesi",
+  "aciklama": "Yenimahalle Ajans: Yenimahalle ve Ankara'dan son dakika, gündem, yerel yönetim, eğitim, sağlık, spor ve yaşam haberleri. Tarafsız ve doğrulanmış yerel habercilik.",
+  "dil": "tr-TR",
+  "renk": "#c8102e",
+  "demo": false,
+  "kurulusYili": 2026,
+  "tema": {
+    "duzen": "portal",
+    "ust": "klasik",
+    "manset": "yan",
+    "kenar": "sag",
+    "haber": "klasik",
+    "alt": "koyu",
+    "kart": "duz",
+    "logo": "kutu",
+    "bolum": "cizgi",
+    "baslik": "normal",
+    "renk2": "#1f2937",
+    "zemin": "#ffffff",
+    "kartZemin": "#f5f6f8",
+    "yazi": "#15171c",
+    "kose": "10px",
+    "fontBaslik": "system-ui,-apple-system,\"Segoe UI\",Roboto,Arial,sans-serif",
+    "fontGovde": "system-ui,-apple-system,\"Segoe UI\",Roboto,Arial,sans-serif"
+  },
+  "kategoriler": [
+    {
+      "slug": "gundem",
+      "ad": "Gündem"
+    },
+    {
+      "slug": "yerel-yonetim",
+      "ad": "Yerel Yönetim"
+    },
+    {
+      "slug": "ekonomi",
+      "ad": "Ekonomi"
+    },
+    {
+      "slug": "egitim",
+      "ad": "Eğitim"
+    },
+    {
+      "slug": "saglik",
+      "ad": "Sağlık"
+    },
+    {
+      "slug": "spor",
+      "ad": "Spor"
+    },
+    {
+      "slug": "kultur-sanat",
+      "ad": "Kültür-Sanat"
+    },
+    {
+      "slug": "yasam",
+      "ad": "Yaşam"
+    }
+  ],
+  "yazarlar": [
+    {
+      "id": "haber-merkezi",
+      "ad": "Yenimahalle Ajans Haber Merkezi",
+      "unvan": "Haber Merkezi",
+      "bio": "Yenimahalle ve Ankara'daki kurumların resmî duyurularını kaynak göstererek habere dönüştürür; günlük hava, nöbetçi eczane ve ulaşım bültenini hazırlar.",
+      "kurum": true,
+      "sosyal": []
+    }
+  ],
+  "kunye": {
+    "imtiyazSahibi": "",
+    "sorumluMudur": "",
+    "adres": "Yenimahalle / Ankara",
+    "telefon": "",
+    "eposta": "iletisim@yenimahalleajans.com",
+    "haberEposta": "haber@yenimahalleajans.com",
+    "reklamEposta": "reklam@yenimahalleajans.com",
+    "kvkkEposta": "kvkk@yenimahalleajans.com",
+    "yerSaglayici": "",
+    "ticaretUnvani": "Yenimahalle Ajans",
+    "mersis": "",
+    "vergiDairesi": "",
+    "vergiNo": ""
+  },
+  "sosyal": {
+    "x": "",
+    "facebook": "",
+    "instagram": "",
+    "youtube": ""
+  },
+  "indexNowKey": "6cd02e21f75efb513b0119a36dde32a0",
+  "analytics": {
+    "ga4": ""
+  },
+  "sayfaBasinaHaber": 20,
+  "yapayZeka": {
+    "aktif": true,
+    "model": "claude-haiku-5-5",
+    "dogrudanYayinla": true,
+    "kaynakliTaslak": false,
+    "yazar": "haber-merkezi",
+    "batch": true,
+    "rehber": false,
+    "maxToken": 2500
+  },
+  "demoSemt": "Batıkent",
+  "gunlukHaber": 1,
+  "anahtarKelimeler": [
+    "Batıkent",
+    "Demetevler",
+    "Şentepe",
+    "Ostim",
+    "İvedik",
+    "Ivedik",
+    "Karşıyaka Mahallesi",
+    "Çiğdemtepe",
+    "Yahyalar",
+    "Ragıp Tüzün",
+    "Esentepe",
+    "Kardelen",
+    "Ergazi",
+    "Macun Mahallesi",
+    "Kaletepe",
+    "Yeşilevler",
+    "Turgut Özal Mahallesi",
+    "Barış Sitesi",
+    "Mehmet Akif Ersoy Mahallesi",
+    "Varlık Mahallesi",
+    "Beştepe",
+    "Emniyet Mahallesi",
+    "Gazi Mahallesi",
+    "Anadolu Mahallesi",
+    "Kentkoop",
+    "Uğur Mumcu Mahallesi",
+    "Pamuklar",
+    "Çarşı Mahallesi",
+    "Ata Mahallesi",
+    "Serhat Mahallesi",
+    "Susuz",
+    "Güzelyaka",
+    "Yakacık",
+    "Alacaatlı",
+    "İnönü Mahallesi",
+    "Kuzey Yıldızı",
+    "Yunus Emre Mahallesi"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Yenimahalle Belediyesi",
+      "url": [
+        "https://www.yenimahalle.bel.tr/Haberler",
+        "https://www.yenimahalle.bel.tr/Duyurular",
+        "https://www.yenimahalle.bel.tr/"
+      ],
+      "ilceFiltresi": false,
+      "kategori": "yerel-yonetim",
+      "desen": "(HaberDetay|DuyuruDetay|Duyuru|Haber|Etkinlik)",
+      "aktif": false,
+      "not": "Site içeriği JavaScript ile yükleniyor; basit okuyucu metni göremiyor. Belediye RSS/API verirse açılacak."
+    },
+    {
+      "ad": "Yenimahalle Kaymakamlığı",
+      "url": [
+        "https://www.yenimahalle.gov.tr/haberler",
+        "https://www.yenimahalle.gov.tr/duyurular"
+      ],
+      "ilceFiltresi": false,
+      "kategori": "gundem",
+      "desen": ".",
+      "metinDesen": "^\\d{2}\\.\\d{2}\\.\\d{4}"
+    },
+    {
+      "ad": "Yenimahalle İlçe Milli Eğitim Müdürlüğü",
+      "url": [
+        "https://yenimahalle.meb.gov.tr/"
+      ],
+      "desen": "(icerik|haber|duyuru)",
+      "ilceFiltresi": false,
+      "kategori": "egitim"
+    },
+    {
+      "ad": "Ankara Valiliği",
+      "url": [
+        "http://www.ankara.gov.tr/haberler",
+        "http://www.ankara.gov.tr/duyurular",
+        "http://www.ankara.gov.tr/"
+      ],
+      "ilceFiltresi": true,
+      "kategori": "gundem"
+    },
+    {
+      "ad": "Ankara İl Milli Eğitim Müdürlüğü",
+      "url": [
+        "https://ankara.meb.gov.tr/"
+      ],
+      "desen": "(icerik|haber|duyuru)",
+      "ilceFiltresi": true,
+      "kategori": "egitim"
+    },
+    {
+      "ad": "Ankara Büyükşehir Belediyesi",
+      "url": [
+        "https://www.ankara.bel.tr/haberler",
+        "https://www.ankara.bel.tr/duyurular"
+      ],
+      "ilceFiltresi": true,
+      "kategori": "yerel-yonetim",
+      "desen": "^/haberler/.+-\\d+$|/duyurular/.+"
+    },
+    {
+      "ad": "EGO Genel Müdürlüğü",
+      "url": [
+        "https://www.ego.gov.tr/tr/haberler",
+        "https://www.ego.gov.tr/tr/duyurular",
+        "https://www.ego.gov.tr/"
+      ],
+      "desen": "(haber|duyuru|sefer|hat)",
+      "ilceFiltresi": true,
+      "kategori": "gundem"
+    },
+    {
+      "ad": "ASKİ Genel Müdürlüğü",
+      "url": [
+        "https://www.aski.gov.tr/tr/Duyurular.aspx",
+        "https://www.aski.gov.tr/tr/Kesinti.aspx",
+        "https://www.aski.gov.tr/"
+      ],
+      "desen": "(haber|duyuru|kesinti|ariza)",
+      "ilceFiltresi": true,
+      "kategori": "gundem"
+    },
+    {
+      "ad": "Başkentgaz",
+      "url": [
+        "https://www.baskentgaz.com.tr/duyurular",
+        "https://www.baskentgaz.com.tr/"
+      ],
+      "desen": "(haber|duyuru|kesinti)",
+      "ilceFiltresi": true,
+      "kategori": "gundem"
+    },
+    {
+      "ad": "Başkent EDAŞ",
+      "url": [
+        "https://www.baskentedas.com.tr/"
+      ],
+      "desen": "(duyuru|kesinti|haber)",
+      "ilceFiltresi": true,
+      "kategori": "gundem"
+    },
+    {
+      "ad": "Ankara İl Sağlık Müdürlüğü",
+      "url": [
+        "https://ankaraism.saglik.gov.tr/TR-156373/haberler.html",
+        "https://ankaraism.saglik.gov.tr/TR-156370/duyurular.html"
+      ],
+      "desen": "(TR-\\d+|haber|duyuru)",
+      "ilceFiltresi": true,
+      "kategori": "saglik"
+    },
+    {
+      "ad": "Karayolları Genel Müdürlüğü",
+      "url": [
+        "https://www.kgm.gov.tr/"
+      ],
+      "desen": "(duyuru|haber|yol)",
+      "ilceFiltresi": true,
+      "kategori": "gundem"
+    }
+  ],
+  "servis": {
+    "hava": {
+      "enlem": 39.9697,
+      "boylam": 32.8106,
+      "kaynak": "Open-Meteo"
+    },
+    "eczane": {
+      "ad": "Ankara Eczacı Odası",
+      "url": [
+        "https://www.aeo.org.tr/nobetci-eczaneler",
+        "https://www.aeo.org.tr/"
+      ],
+      "ekKelimeler": [
+        "Batıkent",
+        "Demetevler",
+        "Şentepe",
+        "Ostim"
+      ]
+    }
+  },
+  "gunlukServis": {
+    "aktif": true,
+    "yazar": "haber-merkezi"
+  },
+  "servisIndeksGun": 2,
+  "yayinSaatleri": {
+    "hava-durumu": "07:00",
+    "yol-durumu": "08:00",
+    "nobetci-eczaneler": "09:00",
+    "haber": "10:00"
+  }
+}
