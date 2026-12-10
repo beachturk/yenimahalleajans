@@ -1,0 +1,47 @@
+# Yenimahalle Ajans: günlük otomatik yayın + cPanel'e FTP ile yükleme.
+# Gerekli GitHub Secrets (Settings > Secrets and variables > Actions):
+#   ANTHROPIC_API_KEY  : Claude API anahtarı (yoksa yalnızca bülten + kuyruk çalışır)
+#   FTP_SUNUCU         : ör. likya.veridyen.com
+#   FTP_KULLANICI      : cPanel FTP kullanıcısı
+#   FTP_SIFRE          : FTP şifresi
+name: Yenimahalle günlük yayın
+on:
+  schedule:
+    - cron: '15 3 * * *'      # 06:15 TR: 4 yazı tek batch ile üretilir, 07/08/09/10 saatlerine zamanlanır
+    - cron: '1 4,5,6,7 * * *' # 07:01, 08:01, 09:01, 10:01 TR: sadece derle + yükle (zamanı gelen yazı yayına girer)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: yenimahalle-gunluk
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: İçerik üret ve derle
+        if: github.event.schedule != '1 4,5,6,7 * * *'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TZ: Europe/Istanbul
+        run: node _motor/gunluk-yayin.js yenimahalleajans.com
+      - name: Sadece derle (zamanlanmış yazıyı yayına al)
+        if: github.event.schedule == '1 4,5,6,7 * * *'
+        env: { TZ: Europe/Istanbul }
+        run: node _motor/build.js yenimahalleajans.com
+      - name: Yeni içeriği depoya kaydet
+        run: |
+          git config user.name "yayin-botu"
+          git config user.email "yayin-botu@users.noreply.github.com"
+          git add -A yenimahalleajans.com/icerik yenimahalleajans.com/kuyruk yenimahalleajans.com/statik
+          git diff --cached --quiet || git commit -m "Günlük yayın $(date +%F)" && git push
+      - name: cPanel'e yükle (FTPS)
+        env:
+          FTP_SUNUCU: ${{ secrets.FTP_SUNUCU }}
+          FTP_KULLANICI: ${{ secrets.FTP_KULLANICI }}
+          FTP_SIFRE: ${{ secrets.FTP_SIFRE }}
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y lftp
+          lftp -u "$FTP_KULLANICI","$FTP_SIFRE" "$FTP_SUNUCU" -e "set ftp:ssl-force true; mirror -R --only-newer --parallel=4 --verbose=1 yenimahalleajans.com/dist/ public_html/; quit"
