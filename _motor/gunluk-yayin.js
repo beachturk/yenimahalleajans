@@ -122,7 +122,7 @@ tarih: ${zaman || L.isoTR(new Date()).slice(0, 16).replace('T', ' ')}
 kategori: ${S.kategoriler.some((k) => k.slug === h.kategori) ? h.kategori : 'gundem'}
 yazar: ${ai.yazar || S.yazarlar[0].id}
 gorselAlt: ${temiz(h.gorselAlt || h.baslik)}
-${h.gorsel ? `gorsel: ${h.gorsel}\ngorselKaynak: ${temiz(h.gorselKaynak)}\ngorselKaynakUrl: ${h.gorselKaynakUrl}\n` : ''}etiketler: ${(h.etiketler || []).map(temiz).join(', ')}
+${h.gorsel ? ['gorsel', 'gorselKaynak', 'gorselKaynakUrl', 'gorselYazar', 'gorselLisans', 'gorselLisansUrl', 'gorselTemsili'].filter((k) => h[k]).map((k) => `${k}: ${temiz(h[k])}\n`).join('') : ''}${h.gorselAra ? `gorselAra: ${temiz(h.gorselAra)}\n` : ''}etiketler: ${(h.etiketler || []).map(temiz).join(', ')}
 ${kaynak ? `kaynakUrl: ${kaynak.link}\nkaynakAd: ${temiz(kaynak.kaynakAd)}\n` : ''}${taslak ? 'taslak: evet\n' : ''}---
 ${h.govde.trim()}
 ${kaynak ? `\n*Kaynak: ${kaynak.kaynakAd}, [${temiz(kaynak.baslik)}](${kaynak.link})*\n` : ''}`;
@@ -131,7 +131,7 @@ ${kaynak ? `\n*Kaynak: ${kaynak.kaynakAd}, [${temiz(kaynak.baslik)}](${kaynak.li
 }
 
 const KURALLAR = (S) => `Kurallar: başlık 60-90 karakter ve ilçe adını içersin; spot 120-155 karakter; gövde en az 3 adet "## " ara başlık içersin; paragraflar kısa olsun; kategori şu listeden biri olsun: ${S.kategoriler.map((k) => k.slug).join(', ')}.
-YALNIZCA şu JSON'u döndür: {"baslik":"","spot":"","kategori":"","etiketler":["",""],"gorselAlt":"","govde":"markdown"}`;
+YALNIZCA şu JSON'u döndür: {"baslik":"","spot":"","kategori":"","etiketler":["",""],"gorselAlt":"","gorselAra":"konuyu anlatan 2-4 kelimelik İNGİLİZCE stok fotoğraf arama ifadesi (kişi veya kurum adı yok, ör. \"school classroom\")","govde":"markdown"}`;
 
 // Gerçek bir kaynak duyurudan özgün haber
 function kaynakIstem(S, aday) {
@@ -155,16 +155,11 @@ ${KURALLAR(S)}`;
 async function kaynakSonuc(dir, S, aday, h) {
   const ai = S.yapayZeka || {};
   if (aday.kategori && !h.kategori) h.kategori = aday.kategori;
-  // Görsel: kaynak kurumun kendi basın fotoğrafı, kaynak adı ve bağlantısıyla. Yoksa build otomatik kapak üretir.
-  if (aday.gorsel && S.kaynakGorsel !== false && !/logo|favicon|varsayilan|default/i.test(aday.gorsel)) {
-    try {
-      const klasor = path.join(dir, 'statik', 'img', 'haber');
-      fs.mkdirSync(klasor, { recursive: true });
-      const ad = `${bugunTR()}-${L.slugify(h.baslik).slice(0, 60)}`;
-      const yol = await K.gorselIndir(aday.gorsel, path.join(klasor, ad));
-      h.gorsel = `/img/haber/${path.basename(yol)}`; h.gorselKaynak = aday.kaynakAd; h.gorselKaynakUrl = aday.link;
-    } catch (e) { /* görsel alınamazsa otomatik kapak kullanılır */ }
-  }
+  // Görsel: kaynağın gerçek haber fotoğrafı (logo/afiş elenir), yoksa lisanslı stok fotoğraf, yoksa havuz.
+  try {
+    const g = await require('./gorsel').gorselBul(dir, S, { slug: `${bugunTR()}-${L.slugify(h.baslik).slice(0, 60)}`, baslik: h.baslik, etiketler: h.etiketler, kategori: h.kategori, kaynakUrl: aday.link, kaynakAd: aday.kaynakAd, gorselAra: h.gorselAra }, console.log);
+    if (g) Object.assign(h, g);
+  } catch (e) { console.log(`    görsel bulunamadı: ${e.message}`); }
   return haberYaz(dir, S, h, { zaman: yayinZamani(S, 'haber'), kaynak: aday, taslak: ai.kaynakliTaslak === true || ai.dogrudanYayinla === false });
 }
 
@@ -377,6 +372,8 @@ async function indexNow(S, urller) {
         else if (aiVar && ai.rehber !== false) { const g = await rehberHaber(dir, S); yeniler.push(g); console.log(`• ${d}: yapay zekâ (rehber) → ${g.dosya}`); }
         else console.log(`• ${d}: ⚠ kaynakta yeni duyuru yok, kuyruk boş, ANTHROPIC_API_KEY tanımlı değil; bugün haber yok.`);
       }
+      // 3) Görseli olmayan yazılara gerçek fotoğraf (kaynak fotoğrafı > lisanslı stok > havuz)
+      try { await require('./gorsel').gorselTamamla(dir, S); } catch (e) { console.log(`  ⚠ görsel tamamlama: ${e.message}`); }
       const r = build(d);
       console.log(`  ✔ derlendi: ${r.haber} haber`);
       r.uyarilar.forEach((u) => console.log(`  ⚠ ${u}`));
