@@ -8,6 +8,13 @@ gorselAlt: Flag futbol turnuvası
 etiketler: flag futbol, Ankara Büyükşehir Belediyesi, amatör spor, 2028 Olimpiyatları
 kaynakUrl: https://www.ankara.bel.tr/haberler/baskent-te-flag-futbol-heyecani-18612
 kaynakAd: Ankara Büyükşehir Belediyesi
+gorsel: /img/haber/ankarada-flag-futbol-turnuvasi-119-sporcu.jpg
+gorselTemsili: evet
+gorselKaynak: Mrpresidentfaris / Wikimedia Commons (temsili)
+gorselKaynakUrl: https://commons.wikimedia.org/w/index.php?curid=44938473
+gorselYazar: Mrpresidentfaris
+gorselLisans: CC BY-SA 4.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/4.0/
 ---
 Ankara Büyükşehir Belediyesi'nin (ABB) açıklamasına göre "2026 Ankara FF Cup Flag Futbol Turnuvası" düzenlendi. Turnuvada 7 takım, 119 sporcu, 15 hakem ve 4 antrenör bir araya geldi.
 

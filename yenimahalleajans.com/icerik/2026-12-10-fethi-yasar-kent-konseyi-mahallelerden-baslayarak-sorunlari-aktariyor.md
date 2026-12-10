@@ -8,6 +8,13 @@ gorselAlt: Ankara Kent Konseyi Genel Kurul Bülteni
 etiketler: Fethi Yaşar, Ankara Kent Konseyi, Yenimahalle Belediyesi, yerel yönetim
 kaynakUrl: https://www.ankara.bel.tr/haberler/akk-genel-kurul-bulteni-hazirlandi-18615
 kaynakAd: Ankara Büyükşehir Belediyesi
+gorsel: /img/haber/fethi-yasar-kent-konseyi-mahallelerden-baslayarak-sorunlari-aktariyor.jpg
+gorselTemsili: evet
+gorselKaynak: jepoirrier / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/57519914@N00/6489494111
+gorselYazar: jepoirrier
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Ankara Büyükşehir Belediyesi'nin duyurusuna göre Ankara Kent Konseyi (AKK), 12 Eylül 2026'da gerçekleştirdiği 7. Olağan Genel Kurulu ve 4. Seçimli Genel Kurulu'nun ardından "Ankara Kent Konseyi Genel Kurul Bülteni"ni yayımladı. Bültende yer alan isimler arasında Yenimahalle Belediye Başkanı Fethi Yaşar da bulunuyor.
 

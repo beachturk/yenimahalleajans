@@ -8,6 +8,13 @@ gorselAlt: Yenimahalle hava durumu 10 Aralık 2026 Perşembe: kapalı ve soğuk 
 etiketler: Yenimahalle hava durumu, Ankara hava durumu
 slug: yenimahalle-hava-durumu-2026-12-10
 tur: servis
+gorsel: /img/haber/yenimahalle-hava-durumu-2026-12-10.jpg
+gorselTemsili: evet
+gorselKaynak: Tsdlnsaıd / Wikimedia Commons (temsili)
+gorselKaynakUrl: https://commons.wikimedia.org/w/index.php?curid=162388138
+gorselYazar: Tsdlnsaıd
+gorselLisans: CC BY-SA 4.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/4.0/
 ---
 Yenimahalle'de bugün gökyüzü kapalı geçecek. Yağış ihtimali yüzde 0, yani şemsiyeye gerek yok, ama hava soğuk. Gün içinde sıcaklık -5 ile 1 derece arasında seyredecek.
 

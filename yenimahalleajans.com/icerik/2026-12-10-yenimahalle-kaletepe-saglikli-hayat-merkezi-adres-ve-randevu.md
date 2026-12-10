@@ -8,6 +8,13 @@ gorselAlt: Sağlıklı Hayat Merkezi
 etiketler: Yenimahalle, Kaletepe, Sağlıklı Hayat Merkezi, Ankara İl Sağlık Müdürlüğü
 kaynakUrl: https://ankaraism.saglik.gov.tr/TR-278124/yenimahalle-kaletepe-saglikli-hayat-merkezi.html
 kaynakAd: Ankara İl Sağlık Müdürlüğü
+gorsel: /img/haber/yenimahalle-kaletepe-saglikli-hayat-merkezi-adres-ve-randevu.jpg
+gorselTemsili: evet
+gorselKaynak: DFID - UK Department for International Development / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/14214150@N02/33110237794
+gorselYazar: DFID - UK Department for International Development
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Ankara İl Sağlık Müdürlüğü'nün internet sitesindeki bilgilere göre Yenimahalle'de hizmet veren Sağlıklı Hayat Merkezleri'nden biri Kaletepe Mahallesi'nde bulunuyor. Merkez, il sağlık müdürlüğünün sağlık tesisleri listesinde "Yenimahalle Kaletepe Sağlıklı Hayat Merkezi" adıyla yer alıyor.
 

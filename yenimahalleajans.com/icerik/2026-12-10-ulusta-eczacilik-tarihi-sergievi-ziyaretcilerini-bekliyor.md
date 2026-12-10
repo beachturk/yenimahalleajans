@@ -8,6 +8,13 @@ gorselAlt: Eczacılık tarihi sergievi
 etiketler: Eczacılık Tarihi Sergievi, Ulus, Ankara Eczacı Odası, Ankara Büyükşehir Belediyesi
 kaynakUrl: https://www.ankara.bel.tr/haberler/ulus-ta-acilan-eczacilik-tarihi-sergievi-ziyaretcilerini-bekliyor-18618
 kaynakAd: Ankara Büyükşehir Belediyesi
+gorsel: /img/haber/ulusta-eczacilik-tarihi-sergievi-ziyaretcilerini-bekliyor.jpg
+gorselTemsili: evet
+gorselKaynak: Alan Stanton / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/53921762@N00/8227815954
+gorselYazar: Alan Stanton
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Ankara Büyükşehir Belediyesi'nin (ABB) duyurusuna göre Ulus'ta açılan Eczacılık Tarihi Sergievi ziyaretçilerini bekliyor. Sergievi, ABB, Ankara Eczacı Odası ve Ankara Kent Konseyi'nin iş birliğiyle 13 Ekim'de açıldı.
 

@@ -8,6 +8,13 @@ gorselAlt: Yenimahalle Kaymakamlığı
 etiketler: Yenimahalle Kaymakamlığı, Dünya Engelliler Günü, Tahsin Kurtbeyoğlu, sosyal hizmet
 kaynakUrl: https://www.yenimahalle.gov.tr/3-arkkalik-dunya-engelliler-gunuaile-ziyareti
 kaynakAd: Yenimahalle Kaymakamlığı
+gorsel: /img/haber/yenimahalle-kaymakami-engelliler-gunu-aile-ziyareti.jpg
+gorselTemsili: evet
+gorselKaynak: Ömer Ünlü / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/55293400@N07/40368573854
+gorselYazar: Ömer Ünlü
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Yenimahalle Kaymakamlığı'nın açıklamasına göre, Yenimahalle Kaymakamı Tahsin Kurtbeyoğlu, 3 Aralık Dünya Engelliler Günü kapsamında ilçede yaşayan iki aileyi ziyaret etti. Ziyarette Kaymakam Kurtbeyoğlu'na Yenimahalle Sosyal Hizmet Merkezi Müdürü Turap Güller eşlik etti.
 

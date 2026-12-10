@@ -8,6 +8,13 @@ gorselAlt: Yenimahalle Fen Lisesi'nde düzenlenen program
 etiketler: Yenimahalle Fen Lisesi, dijital hukuk, Yıldırım Beyazıt Üniversitesi, Yenimahalle Kaymakamlığı
 kaynakUrl: https://www.yenimahalle.gov.tr/dijital-dunyada-hukuki-farkindalik-projesi
 kaynakAd: Yenimahalle Kaymakamlığı
+gorsel: /img/haber/yenimahalle-fen-lisesinde-dijital-dunyada-hukuki-farkindalik-programi.jpg
+gorselTemsili: evet
+gorselKaynak: ToGa Wanderings / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/69031678@N00/6416193813
+gorselYazar: ToGa Wanderings
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Yenimahalle Kaymakamlığı'nın duyurusuna göre "Dijital Dünyada Hukuki Farkındalık Projesi" kapsamında Yenimahalle Fen Lisesi'nde bir program düzenlendi. Programa Yenimahalle Kaymakamı Tahsin Kurtbeyoğlu da katıldı.
 

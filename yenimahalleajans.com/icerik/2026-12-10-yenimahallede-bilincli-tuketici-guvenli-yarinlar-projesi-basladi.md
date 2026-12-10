@@ -8,6 +8,13 @@ gorselAlt: Tüketici hakları semineri
 etiketler: Yenimahalle, tüketici hakları, Tüketici Hakem Heyeti, Yenimahalle Kaymakamlığı
 kaynakUrl: https://www.yenimahalle.gov.tr/biliiiincli-tuketici-guvenli-yarinlar-projesi
 kaynakAd: Yenimahalle Kaymakamlığı
+gorsel: /img/haber/yenimahallede-bilincli-tuketici-guvenli-yarinlar-projesi-basladi.jpg
+gorselTemsili: evet
+gorselKaynak: Beyond My Ken / Wikimedia Commons (temsili)
+gorselKaynakUrl: https://commons.wikimedia.org/w/index.php?curid=40606284
+gorselYazar: Beyond My Ken
+gorselLisans: CC BY-SA 4.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/4.0/
 ---
 Yenimahalle Kaymakamlığı'nın açıklamasına göre, Kaymakamlık Proje Birimi tarafından yürütülen "Bilinçli Tüketici, Güvenli Yarınlar Projesi" kapsamında ilk bilgilendirme semineri yapıldı. Seminer, Yenimahalle'deki Şehit Erdal Çetin Ortaokulu'nda gerçekleştirildi.
 
