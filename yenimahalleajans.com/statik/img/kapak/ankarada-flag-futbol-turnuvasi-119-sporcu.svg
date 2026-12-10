@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#0b0f17"/></linearGradient></defs>
-<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="14" fill="#c8102e"/>
-<circle cx="1080" cy="560" r="260" fill="#fff" opacity=".04"/><circle cx="1120" cy="120" r="140" fill="#fff" opacity=".04"/>
-<rect x="80" y="70" width="140" height="50" rx="6" fill="#c8102e"/><text x="150" y="104" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">SPOR</text>
-<text x="80" y="252" font-size="64" font-weight="800" fill="#fff">Ankara&#39;da flag futbol</text><text x="80" y="330" font-size="64" font-weight="800" fill="#fff">turnuvası: 7 takım ve 119</text><text x="80" y="408" font-size="64" font-weight="800" fill="#fff">sporcu yarıştı</text>
-<rect x="80" y="575" width="56" height="56" rx="8" fill="#c8102e"/><text x="108" y="613" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">YA</text>
-<text x="152" y="603" font-size="28" font-weight="700" fill="#fff">Yenimahalle Ajans</text><text x="152" y="630" font-size="20" fill="#cbd5e1">10 Aralık 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif" role="img" aria-label="Ankara&#39;da flag futbol turnuvası: 7 takım ve 119 sporcu yarıştı">
+<defs><linearGradient id="g" gradientTransform="rotate(265 .5 .5)"><stop offset="0" stop-color="#ea580c"/><stop offset="1" stop-color="#431407"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect x="132" y="-200" width="108" height="1200" fill="#fff" opacity="0.07" transform="rotate(43 132 0)"/><rect x="221" y="-200" width="92" height="1200" fill="#fff" opacity="0.04" transform="rotate(32 221 0)"/><rect x="461" y="-200" width="94" height="1200" fill="#fff" opacity="0.06" transform="rotate(22 461 0)"/><rect x="911" y="-200" width="121" height="1200" fill="#fff" opacity="0.06" transform="rotate(29 911 0)"/><rect x="40" y="-200" width="82" height="1200" fill="#fff" opacity="0.04" transform="rotate(45 40 0)"/><rect x="898" y="-200" width="59" height="1200" fill="#fff" opacity="0.05" transform="rotate(23 898 0)"/><rect x="479" y="-200" width="55" height="1200" fill="#fff" opacity="0.05" transform="rotate(31 479 0)"/>
+<text x="600" y="342.6666666666667" font-size="128" font-weight="900" fill="#fff" fill-opacity=".92" text-anchor="middle" letter-spacing="4">SPOR</text>
+<rect x="540" y="382.6666666666667" width="120" height="8" rx="4" fill="#c8102e"/>
+<text x="600" y="442.6666666666667" font-size="26" fill="#fff" fill-opacity=".75" text-anchor="middle">Yenimahalle Ajans · 10 Aralık 2026</text>
 </svg>

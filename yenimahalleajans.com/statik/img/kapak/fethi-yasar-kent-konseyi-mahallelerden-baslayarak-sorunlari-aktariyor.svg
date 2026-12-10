@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#365314"/><stop offset="1" stop-color="#0b0f17"/></linearGradient></defs>
-<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="14" fill="#c8102e"/>
-<circle cx="1080" cy="560" r="260" fill="#fff" opacity=".04"/><circle cx="1120" cy="120" r="140" fill="#fff" opacity=".04"/>
-<rect x="80" y="70" width="269" height="50" rx="6" fill="#c8102e"/><text x="214.5" y="104" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">YEREL YÖNETİM</text>
-<text x="80" y="213" font-size="64" font-weight="800" fill="#fff">Yenimahalle Belediye Başkanı</text><text x="80" y="291" font-size="64" font-weight="800" fill="#fff">Fethi Yaşar: Kent Konseyi</text><text x="80" y="369" font-size="64" font-weight="800" fill="#fff">sorunları mahallelerden</text><text x="80" y="447" font-size="64" font-weight="800" fill="#fff">yönetime taşıyor</text>
-<rect x="80" y="575" width="56" height="56" rx="8" fill="#c8102e"/><text x="108" y="613" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">YA</text>
-<text x="152" y="603" font-size="28" font-weight="700" fill="#fff">Yenimahalle Ajans</text><text x="152" y="630" font-size="20" fill="#cbd5e1">10 Aralık 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif" role="img" aria-label="Yenimahalle Belediye Başkanı Fethi Yaşar: Kent Konseyi sorunları mahallelerden yönetime taşıyor">
+<defs><linearGradient id="g" gradientTransform="rotate(24 .5 .5)"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0b1a4a"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect x="977" y="-200" width="112" height="1200" fill="#fff" opacity="0.04" transform="rotate(46 977 0)"/><rect x="323" y="-200" width="100" height="1200" fill="#fff" opacity="0.04" transform="rotate(42 323 0)"/><rect x="281" y="-200" width="140" height="1200" fill="#fff" opacity="0.04" transform="rotate(44 281 0)"/><rect x="659" y="-200" width="147" height="1200" fill="#fff" opacity="0.03" transform="rotate(21 659 0)"/><rect x="806" y="-200" width="130" height="1200" fill="#fff" opacity="0.05" transform="rotate(30 806 0)"/><rect x="-122" y="-200" width="47" height="1200" fill="#fff" opacity="0.04" transform="rotate(31 -122 0)"/><rect x="-70" y="-200" width="149" height="1200" fill="#fff" opacity="0.04" transform="rotate(32 -70 0)"/>
+<text x="600" y="332" font-size="96" font-weight="900" fill="#fff" fill-opacity=".92" text-anchor="middle" letter-spacing="4">YEREL YÖNETİM</text>
+<rect x="540" y="372" width="120" height="8" rx="4" fill="#c8102e"/>
+<text x="600" y="432" font-size="26" fill="#fff" fill-opacity=".75" text-anchor="middle">Yenimahalle Ajans · 10 Aralık 2026</text>
 </svg>
