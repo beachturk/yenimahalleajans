@@ -24,7 +24,7 @@ jobs:
       - name: İçerik üret ve derle
         if: github.event.schedule != '1 4,5,6,7 * * *'
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.HABERSITELERI }}
           TZ: Europe/Istanbul
         run: node _motor/gunluk-yayin.js yenimahalleajans.com
       - name: Sadece derle (zamanlanmış yazıyı yayına al)
