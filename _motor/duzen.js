@@ -113,12 +113,14 @@ module.exports = function duzenler(C) {
 <div class="kap">${ticker('Son Dakika')}</div>
 </header>`,
     anasayfa: () => {
-      const sl = al(8), sur = al(2), one = al(4);
+      const sl = al(5), sur = al(2), one = al(4);
+      const sol = `${B.buyukListe('gundem')}${B.buyukListe('yerel-yonetim')}${B.buyukListe('ekonomi')}`;
+      const yanK = `<aside class="yan">${numarali('Son Haberler', haberler.slice(0, 6))}${ihbar()}</aside>`;
+      // Az haber varken boş sütun kalmasın: yan kısım manşetin yanına, liste yoksa ızgara hiç basılmaz.
       return `<div class="kap">
-<section class="p-manset">${slider(sl)}<div class="p-sur">${sur.map((h) => K.kaplama(h, { n: 2 })).join('')}</div></section>
+<section class="p-manset">${slider(sl)}${sur.length ? `<div class="p-sur">${sur.map((h) => K.kaplama(h, { n: 2 })).join('')}</div>` : yanK}</section>
 ${one.length ? `<section class="p-one g4">${one.map((h) => K.dikey(h, { kat: true })).join('')}</section>` : ''}
-<div class="izg-yan"><div>${B.buyukListe('gundem')}${B.buyukListe('yerel-yonetim')}${B.buyukListe('ekonomi')}</div>
-<aside class="yan">${numarali('Son Haberler', haberler.slice(0, 6))}${ihbar()}</aside></div>
+${sur.length ? (sol.trim() ? `<div class="izg-yan"><div>${sol}</div>${yanK}</div>` : `<div class="g3">${yanK}</div>`) : ''}
 </div>
 ${galeri(`Fotoğraflarla ${S.ilce}`, al(6))}
 <div class="kap"><div class="g3">${B.kutu('egitim')}${B.kutu('saglik')}${B.kutu('spor')}</div>

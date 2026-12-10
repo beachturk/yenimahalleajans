@@ -181,7 +181,11 @@ ${KURALLAR(S)}`;
 // --- Günlük servis yazıları: hava durumu, yol durumu, nöbetçi eczaneler ---
 // Veriler kaynaklardan toplanır, yazıyı yapay zekâ yazar (veri dışına çıkmadan). API yoksa veri sayfası yayımlanır.
 // Her biri "tur: servis" olarak işaretlenir; build eski servis sayfalarını noindex yapar.
-const YOL_KELIMELERI = ['yol', 'trafik', 'trafige', 'kapat', 'guzergah', 'sefer', 'asfalt', 'kavsak', 'kopru', 'metro', 'ankaray', 'otobus', 'durak', 'buzlanma', 'kar', 'tuzlama', 'kesinti', 'ariza', 'su', 'dogalgaz', 'elektrik'];
+// Yol/kesinti yazısı yalnızca "yolServisi: true" işaretli kurumlardan (ABB, EGO, ASKİ, Başkentgaz, Başkent EDAŞ, KGM)
+// ve yalnızca kelime başında eşleşen bu ifadelerden beslenir (eski alt-dize eşleşmesi "Sunulmuştur"u "su" sanıyordu).
+const YOL_IFADE = /(?:^|[^a-z0-9])(yol calismas|yol yapim|yol bakim|asfalt|trafige kapa|trafik duzenleme|trafik akisi|alternatif guzergah|guzergah degis|sefer|metro|ankaray|teleferik|otobus hatt|kavsak|kopru|alt gecit|ust gecit|buzlanma|tuzlama|kar kureme|kar mesaisi|su kesinti|planli kesinti|elektrik kesinti|enerji kesinti|dogal ?gaz kesinti|gaz kesinti|kesinti|ariza|sebeke|boru hatt|isale hatt)/;
+const sadeMetin = (t) => String(t || '').toLocaleLowerCase('tr-TR').replace(/ı/g, 'i').replace(/ğ/g, 'g').replace(/ü/g, 'u').replace(/ş/g, 's').replace(/ö/g, 'o').replace(/ç/g, 'c').replace(/[âà]/g, 'a').replace(/î/g, 'i').replace(/û/g, 'u');
+const yolIlgili = (t) => YOL_IFADE.test(sadeMetin(t));
 const servisVarMi = (dir, anahtar) => fs.readdirSync(path.join(dir, 'icerik')).some((f) => f.startsWith(bugunTR()) && f.includes(anahtar));
 const tarihUzun = (d = new Date()) => new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', weekday: 'long', timeZone: 'Europe/Istanbul' }).format(d);
 
@@ -234,6 +238,7 @@ async function servisEczane(dir, S) {
   let liste = null;
   try { liste = await K.nobetciEczaneler(S); } catch (e) { console.log(`  ⚠ nöbetçi eczane listesi alınamadı: ${e.message}`); }
   const var_ = liste && liste.liste.length;
+  if (!var_) throw new Error('nöbetçi eczane listesi alınamadı, yazı atlandı');
   const govde = var_
     ? `${S.ilce}'de ${tarihUzun()} günü nöbet tutan eczaneler aşağıda yer alıyor. Nöbet saatleri genellikle akşam 19.00'da başlar ve ertesi sabah 08.30'a kadar sürer.
 
@@ -257,17 +262,18 @@ ${liste.liste.map((x) => `- ${x}`).join('\n')}
 async function servisYol(dir, S) {
   const kelimeler = [S.ilce, ...(S.anahtarKelimeler || [])];
   const duyurular = [];
-  for (const k of (S.kaynaklar || []).filter((x) => x.aktif !== false && x.bultende !== false)) {
+  for (const k of (S.kaynaklar || []).filter((x) => x.aktif !== false && (x.yolServisi === true || (x.yolServisi === undefined && /Büyükşehir|EGO|ASKİ|Başkentgaz|EDAŞ|Karayolları/.test(x.ad))))) {
     try {
       const { ogeler } = await K.kaynaktanOgeler(k);
       for (const o of ogeler.slice(0, 25)) {
         const t = `${o.baslik} ${o.ozet}`;
-        if (!K.icerirMi(t, YOL_KELIMELERI)) continue;
-        if (k.ilceFiltresi && !K.icerirMi(t, kelimeler)) continue;
+        if (!yolIlgili(t)) continue;
+        if (!K.icerirMi(t, kelimeler)) continue; // her zaman ilçeyle ilgili olmalı
         if (!duyurular.some((d) => d.link === o.link)) duyurular.push({ ...o, kaynakAd: k.ad });
       }
     } catch (e) { /* kaynak o gün açılmadıysa diğerleriyle devam */ }
   }
+  if (!duyurular.length) throw new Error('bugün ilçeyle ilgili yol/kesinti duyurusu yok, yazı atlandı');
   const govde = `${S.ilce} ve çevresinde ${tarihUzun()} itibarıyla kurumların yayımladığı yol, ulaşım ve altyapı kesintisi duyuruları bu sayfada derlenir.
 
 ## Güncel duyurular
@@ -293,7 +299,9 @@ function servisIstem(S, sp) {
 
 Aşağıdaki VERİLERE dayanarak bugünün "${sp.konu}" yazısını yaz.
 - Veride olmayan hiçbir bilgi, rakam, isim, adres, telefon veya saat EKLEME. Eczane adı, adresi ve telefonu veride nasıl yazıyorsa aynen kullan.
-- Veri bölümündeki bağlantıları ve kaynak satırını markdown olarak koru.
+- Bağlantı listesi döküp bırakma: her duyuruyu kendi cümlelerinle, ne olduğunu ve kimi etkilediğini anlatarak haber diliyle yaz; kaynağını ve bağlantısını cümlenin içinde ver.
+- Veride konuyla ilgisiz görünen bir madde varsa (ör. ihale, atama, tören) onu YAZMA.
+- En sona kaynak satırını markdown olarak koru.
 - Okuyucuya ${S.ilce} özelinde pratik öneriler ver (veriyle tutarlı olsun). Kalıp cümlelerden kaçın; her gün farklı bir giriş cümlesi kur.
 - 200-400 kelime, en az 2 adet "## " ara başlık.
 - Başlık 50-90 karakter, "${S.ilce}" ve bugünün tarihini (${tarihUzun()}) içersin. Spot 120-155 karakter.
