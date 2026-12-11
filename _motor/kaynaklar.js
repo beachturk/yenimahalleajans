@@ -159,8 +159,10 @@ async function nobetciEczaneler(S) {
   let html = '', url = '';
   const hatalar = [];
   // Ankara Eczacı Odası listeyi sayfa açıldıktan sonra kendi JSON adresinden yüklüyor; önce onu dene.
-  const api = e.api || ([].concat(e.url).some((u) => /aeo\.org\.tr/.test(u)) ? 'https://www.aeo.org.tr/getPharmacies/{tarih}' : '');
-  if (api) {
+  // GitHub sunucuları eczacı odasına doğrudan erişemezse sitenin kendi sunucusundaki eczane-veri.php aracı kullanılır.
+  const aeo = [].concat(e.url).some((u) => /aeo\.org\.tr/.test(u));
+  const apiler = e.api ? [e.api] : aeo ? [`${S.url}/eczane-veri.php`, 'https://www.aeo.org.tr/getPharmacies/{tarih}'] : [];
+  for (const api of apiler) {
     const gun = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(new Date());
     const u = api.replace('{tarih}', gun);
     try {
