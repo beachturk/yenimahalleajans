@@ -1,0 +1,278 @@
+{
+  "domain": "pursaklarpusula.com",
+  "url": "https://www.pursaklarpusula.com",
+  "name": "Pursaklar Pusula",
+  "kisaAd": "PP",
+  "slogan": "Pursaklar'ın yönünü gösteren haberler",
+  "ilce": "Pursaklar",
+  "il": "Ankara",
+  "ilceDe": "Pursaklar'da",
+  "ilceDeki": "Pursaklar'daki",
+  "ilceIn": "Pursaklar'ın",
+  "adDe": "Pursaklar Pusula'da",
+  "karakter": "Ankara'nın yeşil kuzeyi, aile ve mahalle hayatı",
+  "aciklama": "Pursaklar Pusula: Pursaklar ve Ankara'dan son dakika, gündem, yerel yönetim, eğitim, sağlık, spor ve yaşam haberleri. Tarafsız ve doğrulanmış yerel habercilik.",
+  "dil": "tr-TR",
+  "renk": "#127c56",
+  "demo": false,
+  "kurulusYili": 2026,
+  "tema": {
+    "duzen": "topluluk",
+    "ust": "ortali",
+    "manset": "yan",
+    "kenar": "sol",
+    "haber": "ortali",
+    "alt": "renkli",
+    "kart": "golge",
+    "logo": "daire",
+    "bolum": "nokta",
+    "baslik": "normal",
+    "renk2": "#f2b705",
+    "zemin": "#f4f8f5",
+    "kartZemin": "#e6f0ea",
+    "yazi": "#16211b",
+    "kose": "16px",
+    "fontBaslik": "\"Trebuchet MS\",\"Segoe UI\",Roboto,sans-serif",
+    "fontGovde": "\"Trebuchet MS\",\"Segoe UI\",Roboto,sans-serif"
+  },
+  "kategoriler": [
+    {
+      "slug": "gundem",
+      "ad": "Gündem"
+    },
+    {
+      "slug": "yerel-yonetim",
+      "ad": "Yerel Yönetim"
+    },
+    {
+      "slug": "ekonomi",
+      "ad": "Ekonomi"
+    },
+    {
+      "slug": "egitim",
+      "ad": "Eğitim"
+    },
+    {
+      "slug": "saglik",
+      "ad": "Sağlık"
+    },
+    {
+      "slug": "spor",
+      "ad": "Spor"
+    },
+    {
+      "slug": "kultur-sanat",
+      "ad": "Kültür-Sanat"
+    },
+    {
+      "slug": "yasam",
+      "ad": "Yaşam"
+    }
+  ],
+  "yazarlar": [
+    {
+      "id": "haber-merkezi",
+      "ad": "Pursaklar Pusula Haber Merkezi",
+      "unvan": "Haber Merkezi",
+      "bio": "Pursaklar ve Ankara'daki kurumların resmî duyurularını kaynak göstererek habere dönüştürür; günlük hava, nöbetçi eczane ve ulaşım bültenini hazırlar.",
+      "kurum": true,
+      "sosyal": []
+    }
+  ],
+  "kunye": {
+    "imtiyazSahibi": "",
+    "sorumluMudur": "",
+    "adres": "Pursaklar / Ankara",
+    "telefon": "",
+    "eposta": "iletisim@pursaklarpusula.com",
+    "haberEposta": "haber@pursaklarpusula.com",
+    "reklamEposta": "reklam@pursaklarpusula.com",
+    "kvkkEposta": "kvkk@pursaklarpusula.com",
+    "yerSaglayici": "",
+    "ticaretUnvani": "Pursaklar Pusula",
+    "mersis": "",
+    "vergiDairesi": "",
+    "vergiNo": ""
+  },
+  "sosyal": {
+    "x": "",
+    "facebook": "",
+    "instagram": "",
+    "youtube": ""
+  },
+  "indexNowKey": "bc7bcd4e0d3f50599c63638901ec4efa",
+  "analytics": {
+    "ga4": ""
+  },
+  "sayfaBasinaHaber": 20,
+  "yapayZeka": {
+    "aktif": true,
+    "model": "claude-haiku-5-5",
+    "dogrudanYayinla": true,
+    "kaynakliTaslak": false,
+    "yazar": "haber-merkezi",
+    "batch": true,
+    "rehber": false,
+    "maxToken": 2500
+  },
+  "gunlukServis": {
+    "aktif": true,
+    "yazar": "haber-merkezi"
+  },
+  "gunlukHaber": 1,
+  "servisIndeksGun": 2,
+  "yayinSaatleri": {
+    "hava-durumu": "07:00",
+    "yol-durumu": "08:00",
+    "nobetci-eczaneler": "09:00",
+    "haber": "10:00"
+  },
+  "kaynaklar": [
+    {
+      "ad": "Pursaklar Belediyesi",
+      "url": [
+        "https://www.pursaklar.bel.tr/Haberler",
+        "https://www.pursaklar.bel.tr/Duyurular",
+        "https://www.pursaklar.bel.tr/"
+      ],
+      "ilceFiltresi": false,
+      "kategori": "yerel-yonetim",
+      "desen": "(HaberDetay|DuyuruDetay|Duyuru|Haber|Etkinlik)",
+      "yolServisi": false
+    },
+    {
+      "ad": "Pursaklar Kaymakamlığı",
+      "url": [
+        "https://www.pursaklar.gov.tr/haberler",
+        "https://www.pursaklar.gov.tr/duyurular"
+      ],
+      "ilceFiltresi": false,
+      "kategori": "gundem",
+      "desen": ".",
+      "metinDesen": "^\\d{2}\\.\\d{2}\\.\\d{4}",
+      "yolServisi": false
+    },
+    {
+      "ad": "Pursaklar İlçe Milli Eğitim Müdürlüğü",
+      "url": [
+        "https://pursaklar.meb.gov.tr/"
+      ],
+      "desen": "(icerik|haber|duyuru)",
+      "ilceFiltresi": false,
+      "kategori": "egitim",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara Valiliği",
+      "url": [
+        "http://www.ankara.gov.tr/haberler",
+        "http://www.ankara.gov.tr/duyurular",
+        "http://www.ankara.gov.tr/"
+      ],
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara İl Milli Eğitim Müdürlüğü",
+      "url": [
+        "https://ankara.meb.gov.tr/"
+      ],
+      "desen": "(icerik|haber|duyuru)",
+      "ilceFiltresi": true,
+      "kategori": "egitim",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara Büyükşehir Belediyesi",
+      "url": [
+        "https://www.ankara.bel.tr/haberler",
+        "https://www.ankara.bel.tr/duyurular"
+      ],
+      "ilceFiltresi": true,
+      "kategori": "yerel-yonetim",
+      "desen": "^/haberler/.+-\\d+$|/duyurular/.+",
+      "yolServisi": true
+    },
+    {
+      "ad": "EGO Genel Müdürlüğü",
+      "url": [
+        "https://www.ego.gov.tr/tr/haberler",
+        "https://www.ego.gov.tr/tr/duyurular",
+        "https://www.ego.gov.tr/"
+      ],
+      "desen": "(haber|duyuru|sefer|hat)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "ASKİ Genel Müdürlüğü",
+      "url": [
+        "https://www.aski.gov.tr/tr/Duyurular.aspx",
+        "https://www.aski.gov.tr/tr/Kesinti.aspx",
+        "https://www.aski.gov.tr/"
+      ],
+      "desen": "(haber|duyuru|kesinti|ariza)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Başkentgaz",
+      "url": [
+        "https://www.baskentgaz.com.tr/duyurular",
+        "https://www.baskentgaz.com.tr/"
+      ],
+      "desen": "(haber|duyuru|kesinti)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Başkent EDAŞ",
+      "url": [
+        "https://www.baskentedas.com.tr/"
+      ],
+      "desen": "(duyuru|kesinti|haber)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Ankara İl Sağlık Müdürlüğü",
+      "url": [
+        "https://ankaraism.saglik.gov.tr/TR-156373/haberler.html",
+        "https://ankaraism.saglik.gov.tr/TR-156370/duyurular.html"
+      ],
+      "desen": "(TR-\\d+|haber|duyuru)",
+      "ilceFiltresi": true,
+      "kategori": "saglik",
+      "yolServisi": false
+    },
+    {
+      "ad": "Karayolları Genel Müdürlüğü",
+      "url": [
+        "https://www.kgm.gov.tr/"
+      ],
+      "desen": "(duyuru|haber|yol)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    }
+  ],
+  "servis": {
+    "hava": {
+      "enlem": 40.0373,
+      "boylam": 32.895,
+      "kaynak": "Open-Meteo"
+    },
+    "eczane": {
+      "ad": "Ankara Eczacı Odası",
+      "url": [
+        "https://www.aeo.org.tr/nobetci-eczaneler"
+      ],
+      "api": "https://www.yenimahalleajans.com/eczane-veri.php"
+    }
+  }
+}

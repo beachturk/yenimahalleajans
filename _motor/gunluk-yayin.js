@@ -41,6 +41,7 @@ function setFM(raw, key, val) {
 
 function kuyruktanYayinla(dir, S) {
   const kuyruk = path.join(dir, 'kuyruk');
+  if (!fs.existsSync(kuyruk)) return null;
   const dosyalar = fs.readdirSync(kuyruk).filter((f) => f.endsWith('.md')).sort();
   if (!dosyalar.length) return null;
   const f = dosyalar[0];

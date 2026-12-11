@@ -1,0 +1,278 @@
+{
+  "domain": "mamaksondakika.com",
+  "url": "https://www.mamaksondakika.com",
+  "name": "Mamak Son Dakika",
+  "kisaAd": "MSD",
+  "slogan": "Mamak'ta olan her şey, anında",
+  "ilce": "Mamak",
+  "il": "Ankara",
+  "ilceDe": "Mamak'ta",
+  "ilceDeki": "Mamak'taki",
+  "ilceIn": "Mamak'ın",
+  "adDe": "Mamak Son Dakika'da",
+  "karakter": "Hızlı, dinamik, son dakika odaklı",
+  "aciklama": "Mamak Son Dakika: Mamak ve Ankara'dan son dakika, gündem, yerel yönetim, eğitim, sağlık, spor ve yaşam haberleri. Tarafsız ve doğrulanmış yerel habercilik.",
+  "dil": "tr-TR",
+  "renk": "#ff4d00",
+  "demo": false,
+  "kurulusYili": 2026,
+  "tema": {
+    "duzen": "sondakika",
+    "ust": "koyu",
+    "manset": "tam",
+    "kenar": "sag",
+    "haber": "kapak",
+    "alt": "koyu",
+    "kart": "cizgili",
+    "logo": "yazi",
+    "bolum": "blok",
+    "baslik": "agir",
+    "renk2": "#ffd400",
+    "zemin": "#ffffff",
+    "kartZemin": "#f4f4f4",
+    "yazi": "#111111",
+    "kose": "2px",
+    "fontBaslik": "\"Arial Black\",\"Helvetica Neue\",Arial,sans-serif",
+    "fontGovde": "system-ui,-apple-system,\"Segoe UI\",Roboto,Arial,sans-serif"
+  },
+  "kategoriler": [
+    {
+      "slug": "gundem",
+      "ad": "Gündem"
+    },
+    {
+      "slug": "yerel-yonetim",
+      "ad": "Yerel Yönetim"
+    },
+    {
+      "slug": "ekonomi",
+      "ad": "Ekonomi"
+    },
+    {
+      "slug": "egitim",
+      "ad": "Eğitim"
+    },
+    {
+      "slug": "saglik",
+      "ad": "Sağlık"
+    },
+    {
+      "slug": "spor",
+      "ad": "Spor"
+    },
+    {
+      "slug": "kultur-sanat",
+      "ad": "Kültür-Sanat"
+    },
+    {
+      "slug": "yasam",
+      "ad": "Yaşam"
+    }
+  ],
+  "yazarlar": [
+    {
+      "id": "haber-merkezi",
+      "ad": "Mamak Son Dakika Haber Merkezi",
+      "unvan": "Haber Merkezi",
+      "bio": "Mamak ve Ankara'daki kurumların resmî duyurularını kaynak göstererek habere dönüştürür; günlük hava, nöbetçi eczane ve ulaşım bültenini hazırlar.",
+      "kurum": true,
+      "sosyal": []
+    }
+  ],
+  "kunye": {
+    "imtiyazSahibi": "",
+    "sorumluMudur": "",
+    "adres": "Mamak / Ankara",
+    "telefon": "",
+    "eposta": "iletisim@mamaksondakika.com",
+    "haberEposta": "haber@mamaksondakika.com",
+    "reklamEposta": "reklam@mamaksondakika.com",
+    "kvkkEposta": "kvkk@mamaksondakika.com",
+    "yerSaglayici": "",
+    "ticaretUnvani": "Mamak Son Dakika",
+    "mersis": "",
+    "vergiDairesi": "",
+    "vergiNo": ""
+  },
+  "sosyal": {
+    "x": "",
+    "facebook": "",
+    "instagram": "",
+    "youtube": ""
+  },
+  "indexNowKey": "cb2368b87be1dc12a263fc0b215ab432",
+  "analytics": {
+    "ga4": ""
+  },
+  "sayfaBasinaHaber": 20,
+  "yapayZeka": {
+    "aktif": true,
+    "model": "claude-haiku-5-5",
+    "dogrudanYayinla": true,
+    "kaynakliTaslak": false,
+    "yazar": "haber-merkezi",
+    "batch": true,
+    "rehber": false,
+    "maxToken": 2500
+  },
+  "gunlukServis": {
+    "aktif": true,
+    "yazar": "haber-merkezi"
+  },
+  "gunlukHaber": 1,
+  "servisIndeksGun": 2,
+  "yayinSaatleri": {
+    "hava-durumu": "07:00",
+    "yol-durumu": "08:00",
+    "nobetci-eczaneler": "09:00",
+    "haber": "10:00"
+  },
+  "kaynaklar": [
+    {
+      "ad": "Mamak Belediyesi",
+      "url": [
+        "https://www.mamak.bel.tr/Haberler",
+        "https://www.mamak.bel.tr/Duyurular",
+        "https://www.mamak.bel.tr/"
+      ],
+      "ilceFiltresi": false,
+      "kategori": "yerel-yonetim",
+      "desen": "(HaberDetay|DuyuruDetay|Duyuru|Haber|Etkinlik)",
+      "yolServisi": false
+    },
+    {
+      "ad": "Mamak Kaymakamlığı",
+      "url": [
+        "https://www.mamak.gov.tr/haberler",
+        "https://www.mamak.gov.tr/duyurular"
+      ],
+      "ilceFiltresi": false,
+      "kategori": "gundem",
+      "desen": ".",
+      "metinDesen": "^\\d{2}\\.\\d{2}\\.\\d{4}",
+      "yolServisi": false
+    },
+    {
+      "ad": "Mamak İlçe Milli Eğitim Müdürlüğü",
+      "url": [
+        "https://mamak.meb.gov.tr/"
+      ],
+      "desen": "(icerik|haber|duyuru)",
+      "ilceFiltresi": false,
+      "kategori": "egitim",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara Valiliği",
+      "url": [
+        "http://www.ankara.gov.tr/haberler",
+        "http://www.ankara.gov.tr/duyurular",
+        "http://www.ankara.gov.tr/"
+      ],
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara İl Milli Eğitim Müdürlüğü",
+      "url": [
+        "https://ankara.meb.gov.tr/"
+      ],
+      "desen": "(icerik|haber|duyuru)",
+      "ilceFiltresi": true,
+      "kategori": "egitim",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara Büyükşehir Belediyesi",
+      "url": [
+        "https://www.ankara.bel.tr/haberler",
+        "https://www.ankara.bel.tr/duyurular"
+      ],
+      "ilceFiltresi": true,
+      "kategori": "yerel-yonetim",
+      "desen": "^/haberler/.+-\\d+$|/duyurular/.+",
+      "yolServisi": true
+    },
+    {
+      "ad": "EGO Genel Müdürlüğü",
+      "url": [
+        "https://www.ego.gov.tr/tr/haberler",
+        "https://www.ego.gov.tr/tr/duyurular",
+        "https://www.ego.gov.tr/"
+      ],
+      "desen": "(haber|duyuru|sefer|hat)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "ASKİ Genel Müdürlüğü",
+      "url": [
+        "https://www.aski.gov.tr/tr/Duyurular.aspx",
+        "https://www.aski.gov.tr/tr/Kesinti.aspx",
+        "https://www.aski.gov.tr/"
+      ],
+      "desen": "(haber|duyuru|kesinti|ariza)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Başkentgaz",
+      "url": [
+        "https://www.baskentgaz.com.tr/duyurular",
+        "https://www.baskentgaz.com.tr/"
+      ],
+      "desen": "(haber|duyuru|kesinti)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Başkent EDAŞ",
+      "url": [
+        "https://www.baskentedas.com.tr/"
+      ],
+      "desen": "(duyuru|kesinti|haber)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Ankara İl Sağlık Müdürlüğü",
+      "url": [
+        "https://ankaraism.saglik.gov.tr/TR-156373/haberler.html",
+        "https://ankaraism.saglik.gov.tr/TR-156370/duyurular.html"
+      ],
+      "desen": "(TR-\\d+|haber|duyuru)",
+      "ilceFiltresi": true,
+      "kategori": "saglik",
+      "yolServisi": false
+    },
+    {
+      "ad": "Karayolları Genel Müdürlüğü",
+      "url": [
+        "https://www.kgm.gov.tr/"
+      ],
+      "desen": "(duyuru|haber|yol)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    }
+  ],
+  "servis": {
+    "hava": {
+      "enlem": 39.9256,
+      "boylam": 32.9126,
+      "kaynak": "Open-Meteo"
+    },
+    "eczane": {
+      "ad": "Ankara Eczacı Odası",
+      "url": [
+        "https://www.aeo.org.tr/nobetci-eczaneler"
+      ],
+      "api": "https://www.yenimahalleajans.com/eczane-veri.php"
+    }
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "domain": "golbasipostasi.com",
+  "url": "https://www.golbasipostasi.com",
+  "name": "Gölbaşı Postası",
+  "kisaAd": "GP",
+  "slogan": "Mogan kıyısından yerel haberler",
+  "ilce": "Gölbaşı",
+  "il": "Ankara",
+  "ilceDe": "Gölbaşı'nda",
+  "ilceDeki": "Gölbaşı'ndaki",
+  "ilceIn": "Gölbaşı'nın",
+  "adDe": "Gölbaşı Postası'nda",
+  "karakter": "Mogan ve Eymir gölleri, doğa, sakin yaşam",
+  "aciklama": "Gölbaşı Postası: Gölbaşı ve Ankara'dan son dakika, gündem, yerel yönetim, eğitim, sağlık, spor ve yaşam haberleri. Tarafsız ve doğrulanmış yerel habercilik.",
+  "dil": "tr-TR",
+  "renk": "#0f8b8d",
+  "demo": false,
+  "kurulusYili": 2026,
+  "tema": {
+    "duzen": "dergi",
+    "ust": "klasik",
+    "manset": "tam",
+    "kenar": "sol",
+    "haber": "kapak",
+    "alt": "renkli",
+    "kart": "golge",
+    "logo": "daire",
+    "bolum": "nokta",
+    "baslik": "zarif",
+    "renk2": "#e9c46a",
+    "zemin": "#f3faf9",
+    "kartZemin": "#e1f1f0",
+    "yazi": "#10282a",
+    "kose": "18px",
+    "fontBaslik": "\"Palatino Linotype\",Palatino,\"Book Antiqua\",Georgia,serif",
+    "fontGovde": "system-ui,-apple-system,\"Segoe UI\",Roboto,Arial,sans-serif"
+  },
+  "kategoriler": [
+    {
+      "slug": "gundem",
+      "ad": "Gündem"
+    },
+    {
+      "slug": "yerel-yonetim",
+      "ad": "Yerel Yönetim"
+    },
+    {
+      "slug": "ekonomi",
+      "ad": "Ekonomi"
+    },
+    {
+      "slug": "egitim",
+      "ad": "Eğitim"
+    },
+    {
+      "slug": "saglik",
+      "ad": "Sağlık"
+    },
+    {
+      "slug": "spor",
+      "ad": "Spor"
+    },
+    {
+      "slug": "kultur-sanat",
+      "ad": "Kültür-Sanat"
+    },
+    {
+      "slug": "yasam",
+      "ad": "Yaşam"
+    }
+  ],
+  "yazarlar": [
+    {
+      "id": "haber-merkezi",
+      "ad": "Gölbaşı Postası Haber Merkezi",
+      "unvan": "Haber Merkezi",
+      "bio": "Gölbaşı ve Ankara'daki kurumların resmî duyurularını kaynak göstererek habere dönüştürür; günlük hava, nöbetçi eczane ve ulaşım bültenini hazırlar.",
+      "kurum": true,
+      "sosyal": []
+    }
+  ],
+  "kunye": {
+    "imtiyazSahibi": "",
+    "sorumluMudur": "",
+    "adres": "Gölbaşı / Ankara",
+    "telefon": "",
+    "eposta": "iletisim@golbasipostasi.com",
+    "haberEposta": "haber@golbasipostasi.com",
+    "reklamEposta": "reklam@golbasipostasi.com",
+    "kvkkEposta": "kvkk@golbasipostasi.com",
+    "yerSaglayici": "",
+    "ticaretUnvani": "Gölbaşı Postası",
+    "mersis": "",
+    "vergiDairesi": "",
+    "vergiNo": ""
+  },
+  "sosyal": {
+    "x": "",
+    "facebook": "",
+    "instagram": "",
+    "youtube": ""
+  },
+  "indexNowKey": "32dcc960d89d466838d5075bcd8d7fd6",
+  "analytics": {
+    "ga4": ""
+  },
+  "sayfaBasinaHaber": 20,
+  "yapayZeka": {
+    "aktif": true,
+    "model": "claude-haiku-5-5",
+    "dogrudanYayinla": true,
+    "kaynakliTaslak": false,
+    "yazar": "haber-merkezi",
+    "batch": true,
+    "rehber": false,
+    "maxToken": 2500
+  },
+  "gunlukServis": {
+    "aktif": true,
+    "yazar": "haber-merkezi"
+  },
+  "gunlukHaber": 1,
+  "servisIndeksGun": 2,
+  "yayinSaatleri": {
+    "hava-durumu": "07:00",
+    "yol-durumu": "08:00",
+    "nobetci-eczaneler": "09:00",
+    "haber": "10:00"
+  },
+  "kaynaklar": [
+    {
+      "ad": "Gölbaşı Belediyesi",
+      "url": [
+        "https://www.golbasi.bel.tr/Haberler",
+        "https://www.golbasi.bel.tr/Duyurular",
+        "https://www.golbasi.bel.tr/"
+      ],
+      "ilceFiltresi": false,
+      "kategori": "yerel-yonetim",
+      "desen": "(HaberDetay|DuyuruDetay|Duyuru|Haber|Etkinlik)",
+      "yolServisi": false
+    },
+    {
+      "ad": "Gölbaşı Kaymakamlığı",
+      "url": [
+        "https://www.golbasi.gov.tr/haberler",
+        "https://www.golbasi.gov.tr/duyurular"
+      ],
+      "ilceFiltresi": false,
+      "kategori": "gundem",
+      "desen": ".",
+      "metinDesen": "^\\d{2}\\.\\d{2}\\.\\d{4}",
+      "yolServisi": false
+    },
+    {
+      "ad": "Gölbaşı İlçe Milli Eğitim Müdürlüğü",
+      "url": [
+        "https://golbasi.meb.gov.tr/"
+      ],
+      "desen": "(icerik|haber|duyuru)",
+      "ilceFiltresi": false,
+      "kategori": "egitim",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara Valiliği",
+      "url": [
+        "http://www.ankara.gov.tr/haberler",
+        "http://www.ankara.gov.tr/duyurular",
+        "http://www.ankara.gov.tr/"
+      ],
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara İl Milli Eğitim Müdürlüğü",
+      "url": [
+        "https://ankara.meb.gov.tr/"
+      ],
+      "desen": "(icerik|haber|duyuru)",
+      "ilceFiltresi": true,
+      "kategori": "egitim",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara Büyükşehir Belediyesi",
+      "url": [
+        "https://www.ankara.bel.tr/haberler",
+        "https://www.ankara.bel.tr/duyurular"
+      ],
+      "ilceFiltresi": true,
+      "kategori": "yerel-yonetim",
+      "desen": "^/haberler/.+-\\d+$|/duyurular/.+",
+      "yolServisi": true
+    },
+    {
+      "ad": "EGO Genel Müdürlüğü",
+      "url": [
+        "https://www.ego.gov.tr/tr/haberler",
+        "https://www.ego.gov.tr/tr/duyurular",
+        "https://www.ego.gov.tr/"
+      ],
+      "desen": "(haber|duyuru|sefer|hat)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "ASKİ Genel Müdürlüğü",
+      "url": [
+        "https://www.aski.gov.tr/tr/Duyurular.aspx",
+        "https://www.aski.gov.tr/tr/Kesinti.aspx",
+        "https://www.aski.gov.tr/"
+      ],
+      "desen": "(haber|duyuru|kesinti|ariza)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Başkentgaz",
+      "url": [
+        "https://www.baskentgaz.com.tr/duyurular",
+        "https://www.baskentgaz.com.tr/"
+      ],
+      "desen": "(haber|duyuru|kesinti)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Başkent EDAŞ",
+      "url": [
+        "https://www.baskentedas.com.tr/"
+      ],
+      "desen": "(duyuru|kesinti|haber)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Ankara İl Sağlık Müdürlüğü",
+      "url": [
+        "https://ankaraism.saglik.gov.tr/TR-156373/haberler.html",
+        "https://ankaraism.saglik.gov.tr/TR-156370/duyurular.html"
+      ],
+      "desen": "(TR-\\d+|haber|duyuru)",
+      "ilceFiltresi": true,
+      "kategori": "saglik",
+      "yolServisi": false
+    },
+    {
+      "ad": "Karayolları Genel Müdürlüğü",
+      "url": [
+        "https://www.kgm.gov.tr/"
+      ],
+      "desen": "(duyuru|haber|yol)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    }
+  ],
+  "servis": {
+    "hava": {
+      "enlem": 39.7887,
+      "boylam": 32.8058,
+      "kaynak": "Open-Meteo"
+    },
+    "eczane": {
+      "ad": "Ankara Eczacı Odası",
+      "url": [
+        "https://www.aeo.org.tr/nobetci-eczaneler"
+      ],
+      "api": "https://www.yenimahalleajans.com/eczane-veri.php"
+    }
+  }
+}

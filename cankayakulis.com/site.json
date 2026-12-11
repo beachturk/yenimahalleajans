@@ -1,0 +1,278 @@
+{
+  "domain": "cankayakulis.com",
+  "url": "https://www.cankayakulis.com",
+  "name": "Çankaya Kulis",
+  "kisaAd": "ÇK",
+  "slogan": "Başkentin kulisinden, Çankaya'nın gündeminden",
+  "ilce": "Çankaya",
+  "il": "Ankara",
+  "ilceDe": "Çankaya'da",
+  "ilceDeki": "Çankaya'daki",
+  "ilceIn": "Çankaya'nın",
+  "adDe": "Çankaya Kulis'te",
+  "karakter": "Başkentin kalbi; siyaset, diplomasi, kültür ve sanat",
+  "aciklama": "Çankaya Kulis: Çankaya ve Ankara'dan son dakika, gündem, yerel yönetim, eğitim, sağlık, spor ve yaşam haberleri. Tarafsız ve doğrulanmış yerel habercilik.",
+  "dil": "tr-TR",
+  "renk": "#13315c",
+  "demo": false,
+  "kurulusYili": 2026,
+  "tema": {
+    "duzen": "gazete",
+    "ust": "ortali",
+    "manset": "gazete",
+    "kenar": "sag",
+    "haber": "klasik",
+    "alt": "renkli",
+    "kart": "cizgili",
+    "logo": "yazi",
+    "bolum": "cizgi",
+    "baslik": "zarif",
+    "renk2": "#c9a227",
+    "zemin": "#fbf9f4",
+    "kartZemin": "#f1ede3",
+    "yazi": "#1a1a1a",
+    "kose": "0px",
+    "fontBaslik": "Georgia,\"Times New Roman\",serif",
+    "fontGovde": "system-ui,-apple-system,\"Segoe UI\",Roboto,Arial,sans-serif"
+  },
+  "kategoriler": [
+    {
+      "slug": "gundem",
+      "ad": "Gündem"
+    },
+    {
+      "slug": "yerel-yonetim",
+      "ad": "Yerel Yönetim"
+    },
+    {
+      "slug": "ekonomi",
+      "ad": "Ekonomi"
+    },
+    {
+      "slug": "egitim",
+      "ad": "Eğitim"
+    },
+    {
+      "slug": "saglik",
+      "ad": "Sağlık"
+    },
+    {
+      "slug": "spor",
+      "ad": "Spor"
+    },
+    {
+      "slug": "kultur-sanat",
+      "ad": "Kültür-Sanat"
+    },
+    {
+      "slug": "yasam",
+      "ad": "Yaşam"
+    }
+  ],
+  "yazarlar": [
+    {
+      "id": "haber-merkezi",
+      "ad": "Çankaya Kulis Haber Merkezi",
+      "unvan": "Haber Merkezi",
+      "bio": "Çankaya ve Ankara'daki kurumların resmî duyurularını kaynak göstererek habere dönüştürür; günlük hava, nöbetçi eczane ve ulaşım bültenini hazırlar.",
+      "kurum": true,
+      "sosyal": []
+    }
+  ],
+  "kunye": {
+    "imtiyazSahibi": "",
+    "sorumluMudur": "",
+    "adres": "Çankaya / Ankara",
+    "telefon": "",
+    "eposta": "iletisim@cankayakulis.com",
+    "haberEposta": "haber@cankayakulis.com",
+    "reklamEposta": "reklam@cankayakulis.com",
+    "kvkkEposta": "kvkk@cankayakulis.com",
+    "yerSaglayici": "",
+    "ticaretUnvani": "Çankaya Kulis",
+    "mersis": "",
+    "vergiDairesi": "",
+    "vergiNo": ""
+  },
+  "sosyal": {
+    "x": "",
+    "facebook": "",
+    "instagram": "",
+    "youtube": ""
+  },
+  "indexNowKey": "dcda576644d604230e8da35b844e26de",
+  "analytics": {
+    "ga4": ""
+  },
+  "sayfaBasinaHaber": 20,
+  "yapayZeka": {
+    "aktif": true,
+    "model": "claude-haiku-5-5",
+    "dogrudanYayinla": true,
+    "kaynakliTaslak": false,
+    "yazar": "haber-merkezi",
+    "batch": true,
+    "rehber": false,
+    "maxToken": 2500
+  },
+  "gunlukServis": {
+    "aktif": true,
+    "yazar": "haber-merkezi"
+  },
+  "gunlukHaber": 1,
+  "servisIndeksGun": 2,
+  "yayinSaatleri": {
+    "hava-durumu": "07:00",
+    "yol-durumu": "08:00",
+    "nobetci-eczaneler": "09:00",
+    "haber": "10:00"
+  },
+  "kaynaklar": [
+    {
+      "ad": "Çankaya Belediyesi",
+      "url": [
+        "https://www.cankaya.bel.tr/Haberler",
+        "https://www.cankaya.bel.tr/Duyurular",
+        "https://www.cankaya.bel.tr/"
+      ],
+      "ilceFiltresi": false,
+      "kategori": "yerel-yonetim",
+      "desen": "(HaberDetay|DuyuruDetay|Duyuru|Haber|Etkinlik)",
+      "yolServisi": false
+    },
+    {
+      "ad": "Çankaya Kaymakamlığı",
+      "url": [
+        "https://www.cankaya.gov.tr/haberler",
+        "https://www.cankaya.gov.tr/duyurular"
+      ],
+      "ilceFiltresi": false,
+      "kategori": "gundem",
+      "desen": ".",
+      "metinDesen": "^\\d{2}\\.\\d{2}\\.\\d{4}",
+      "yolServisi": false
+    },
+    {
+      "ad": "Çankaya İlçe Milli Eğitim Müdürlüğü",
+      "url": [
+        "https://cankaya.meb.gov.tr/"
+      ],
+      "desen": "(icerik|haber|duyuru)",
+      "ilceFiltresi": false,
+      "kategori": "egitim",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara Valiliği",
+      "url": [
+        "http://www.ankara.gov.tr/haberler",
+        "http://www.ankara.gov.tr/duyurular",
+        "http://www.ankara.gov.tr/"
+      ],
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara İl Milli Eğitim Müdürlüğü",
+      "url": [
+        "https://ankara.meb.gov.tr/"
+      ],
+      "desen": "(icerik|haber|duyuru)",
+      "ilceFiltresi": true,
+      "kategori": "egitim",
+      "yolServisi": false
+    },
+    {
+      "ad": "Ankara Büyükşehir Belediyesi",
+      "url": [
+        "https://www.ankara.bel.tr/haberler",
+        "https://www.ankara.bel.tr/duyurular"
+      ],
+      "ilceFiltresi": true,
+      "kategori": "yerel-yonetim",
+      "desen": "^/haberler/.+-\\d+$|/duyurular/.+",
+      "yolServisi": true
+    },
+    {
+      "ad": "EGO Genel Müdürlüğü",
+      "url": [
+        "https://www.ego.gov.tr/tr/haberler",
+        "https://www.ego.gov.tr/tr/duyurular",
+        "https://www.ego.gov.tr/"
+      ],
+      "desen": "(haber|duyuru|sefer|hat)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "ASKİ Genel Müdürlüğü",
+      "url": [
+        "https://www.aski.gov.tr/tr/Duyurular.aspx",
+        "https://www.aski.gov.tr/tr/Kesinti.aspx",
+        "https://www.aski.gov.tr/"
+      ],
+      "desen": "(haber|duyuru|kesinti|ariza)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Başkentgaz",
+      "url": [
+        "https://www.baskentgaz.com.tr/duyurular",
+        "https://www.baskentgaz.com.tr/"
+      ],
+      "desen": "(haber|duyuru|kesinti)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Başkent EDAŞ",
+      "url": [
+        "https://www.baskentedas.com.tr/"
+      ],
+      "desen": "(duyuru|kesinti|haber)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    },
+    {
+      "ad": "Ankara İl Sağlık Müdürlüğü",
+      "url": [
+        "https://ankaraism.saglik.gov.tr/TR-156373/haberler.html",
+        "https://ankaraism.saglik.gov.tr/TR-156370/duyurular.html"
+      ],
+      "desen": "(TR-\\d+|haber|duyuru)",
+      "ilceFiltresi": true,
+      "kategori": "saglik",
+      "yolServisi": false
+    },
+    {
+      "ad": "Karayolları Genel Müdürlüğü",
+      "url": [
+        "https://www.kgm.gov.tr/"
+      ],
+      "desen": "(duyuru|haber|yol)",
+      "ilceFiltresi": true,
+      "kategori": "gundem",
+      "yolServisi": true
+    }
+  ],
+  "servis": {
+    "hava": {
+      "enlem": 39.9179,
+      "boylam": 32.8627,
+      "kaynak": "Open-Meteo"
+    },
+    "eczane": {
+      "ad": "Ankara Eczacı Odası",
+      "url": [
+        "https://www.aeo.org.tr/nobetci-eczaneler"
+      ],
+      "api": "https://www.yenimahalleajans.com/eczane-veri.php"
+    }
+  }
+}
