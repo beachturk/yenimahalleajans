@@ -6,6 +6,13 @@ kategori: gundem
 yazar: haber-merkezi
 gorselAlt: Keçiören Gündem
 etiketler: Keçiören, Keçiören Gündem, yerel haber, Ankara
+gorsel: /img/haber/keciorengundem-yayina-basladi.jpg
+gorselTemsili: evet
+gorselKaynak: YGulyayeva / Wikimedia Commons (temsili)
+gorselKaynakUrl: https://commons.wikimedia.org/w/index.php?curid=90482731
+gorselYazar: YGulyayeva
+gorselLisans: CC BY-SA 4.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/4.0/
 ---
 Keçiören Gündem, Ankara'nın Keçiören ilçesine odaklanan yerel bir haber sitesi olarak yayına başladı.
 

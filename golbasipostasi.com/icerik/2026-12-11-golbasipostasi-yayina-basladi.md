@@ -6,6 +6,13 @@ kategori: gundem
 yazar: haber-merkezi
 gorselAlt: Gölbaşı Postası
 etiketler: Gölbaşı, Gölbaşı Postası, yerel haber, Ankara
+gorsel: /img/haber/golbasipostasi-yayina-basladi.jpg
+gorselTemsili: evet
+gorselKaynak: Tsdlnsaıd / Wikimedia Commons (temsili)
+gorselKaynakUrl: https://commons.wikimedia.org/w/index.php?curid=162388138
+gorselYazar: Tsdlnsaıd
+gorselLisans: CC BY-SA 4.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/4.0/
 ---
 Gölbaşı Postası, Ankara'nın Gölbaşı ilçesine odaklanan yerel bir haber sitesi olarak yayına başladı.
 

@@ -6,6 +6,13 @@ kategori: gundem
 yazar: haber-merkezi
 gorselAlt: Mamak Son Dakika
 etiketler: Mamak, Mamak Son Dakika, yerel haber, Ankara
+gorsel: /img/haber/mamaksondakika-yayina-basladi.jpg
+gorselTemsili: evet
+gorselKaynak: Ömer Ünlü / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/55293400@N07/40368573854
+gorselYazar: Ömer Ünlü
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Mamak Son Dakika, Ankara'nın Mamak ilçesine odaklanan yerel bir haber sitesi olarak yayına başladı.
 

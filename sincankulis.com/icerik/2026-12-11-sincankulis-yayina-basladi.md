@@ -6,6 +6,13 @@ kategori: gundem
 yazar: haber-merkezi
 gorselAlt: Sincan Kulis
 etiketler: Sincan, Sincan Kulis, yerel haber, Ankara
+gorsel: /img/haber/sincankulis-yayina-basladi.jpg
+gorselTemsili: evet
+gorselKaynak: Ömer Ünlü / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/55293400@N07/40368573854
+gorselYazar: Ömer Ünlü
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Sincan Kulis, Ankara'nın Sincan ilçesine odaklanan yerel bir haber sitesi olarak yayına başladı.
 

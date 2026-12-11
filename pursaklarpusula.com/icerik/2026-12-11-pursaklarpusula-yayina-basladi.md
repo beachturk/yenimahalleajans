@@ -6,6 +6,13 @@ kategori: gundem
 yazar: haber-merkezi
 gorselAlt: Pursaklar Pusula
 etiketler: Pursaklar, Pursaklar Pusula, yerel haber, Ankara
+gorsel: /img/haber/pursaklarpusula-yayina-basladi.jpg
+gorselTemsili: evet
+gorselKaynak: YGulyayeva / Wikimedia Commons (temsili)
+gorselKaynakUrl: https://commons.wikimedia.org/w/index.php?curid=90482731
+gorselYazar: YGulyayeva
+gorselLisans: CC BY-SA 4.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/4.0/
 ---
 Pursaklar Pusula, Ankara'nın Pursaklar ilçesine odaklanan yerel bir haber sitesi olarak yayına başladı.
 
