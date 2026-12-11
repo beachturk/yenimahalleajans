@@ -1,0 +1,74 @@
+# 7 site için günlük otomatik yayın (Yenimahalle ile aynı düzen) + her sitenin cPanel'ine FTP ile yükleme.
+# Gerekli secrets: FTP_SUNUCU (ortak), her site için FTP_KULLANICI_<KOD> ve FTP_SIFRE_<KOD>.
+# Site farklı sunucudaysa ayrıca FTP_SUNUCU_<KOD> eklenebilir. FTP bilgisi girilmemiş site atlanır.
+name: Diğer siteler günlük yayın
+on:
+  schedule:
+    - cron: '29 2 * * *'          # 05:29 TR
+    - cron: '53 3 * * *'          # 06:53 TR
+    - cron: '19 4,5,6,7,8 * * *'  # 07:19 - 11:19 TR
+    - cron: '49 11,15 * * *'      # 14:49, 18:49 TR (yedek)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: yenimahalle-gunluk   # Yenimahalle ile aynı anda çalışmasın (depoya yazma çakışmasın)
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: İçerik üret ve derle
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.HABERSITELERI }}
+          TZ: Europe/Istanbul
+        run: |
+          for s in cankayakulis.com etimesgutbulten.com golbasipostasi.com keciorengundem.com mamaksondakika.com pursaklarpusula.com sincankulis.com; do
+            node _motor/gunluk-yayin.js "$s" || echo "::warning::$s içerik üretiminde hata"
+          done
+      - name: Yeni içeriği depoya kaydet
+        run: |
+          git config user.name "yayin-botu"
+          git config user.email "yayin-botu@users.noreply.github.com"
+          git add -A */icerik */kuyruk */statik
+          git diff --cached --quiet || { git commit -m "Diğer siteler günlük yayın $(date +%F)" && git pull --rebase && git push; }
+      - name: cPanel'lere yükle (FTPS)
+        env:
+          FTP_SUNUCU: ${{ secrets.FTP_SUNUCU }}
+          FTP_KULLANICI_CANKAYA: ${{ secrets.FTP_KULLANICI_CANKAYA }}
+          FTP_SIFRE_CANKAYA: ${{ secrets.FTP_SIFRE_CANKAYA }}
+          FTP_SUNUCU_CANKAYA: ${{ secrets.FTP_SUNUCU_CANKAYA }}
+          FTP_KULLANICI_ETIMESGUT: ${{ secrets.FTP_KULLANICI_ETIMESGUT }}
+          FTP_SIFRE_ETIMESGUT: ${{ secrets.FTP_SIFRE_ETIMESGUT }}
+          FTP_SUNUCU_ETIMESGUT: ${{ secrets.FTP_SUNUCU_ETIMESGUT }}
+          FTP_KULLANICI_GOLBASI: ${{ secrets.FTP_KULLANICI_GOLBASI }}
+          FTP_SIFRE_GOLBASI: ${{ secrets.FTP_SIFRE_GOLBASI }}
+          FTP_SUNUCU_GOLBASI: ${{ secrets.FTP_SUNUCU_GOLBASI }}
+          FTP_KULLANICI_KECIOREN: ${{ secrets.FTP_KULLANICI_KECIOREN }}
+          FTP_SIFRE_KECIOREN: ${{ secrets.FTP_SIFRE_KECIOREN }}
+          FTP_SUNUCU_KECIOREN: ${{ secrets.FTP_SUNUCU_KECIOREN }}
+          FTP_KULLANICI_MAMAK: ${{ secrets.FTP_KULLANICI_MAMAK }}
+          FTP_SIFRE_MAMAK: ${{ secrets.FTP_SIFRE_MAMAK }}
+          FTP_SUNUCU_MAMAK: ${{ secrets.FTP_SUNUCU_MAMAK }}
+          FTP_KULLANICI_PURSAKLAR: ${{ secrets.FTP_KULLANICI_PURSAKLAR }}
+          FTP_SIFRE_PURSAKLAR: ${{ secrets.FTP_SIFRE_PURSAKLAR }}
+          FTP_SUNUCU_PURSAKLAR: ${{ secrets.FTP_SUNUCU_PURSAKLAR }}
+          FTP_KULLANICI_SINCAN: ${{ secrets.FTP_KULLANICI_SINCAN }}
+          FTP_SIFRE_SINCAN: ${{ secrets.FTP_SIFRE_SINCAN }}
+          FTP_SUNUCU_SINCAN: ${{ secrets.FTP_SUNUCU_SINCAN }}
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y lftp
+          yukle() {
+            u="FTP_KULLANICI_$1"; p="FTP_SIFRE_$1"; h="FTP_SUNUCU_$1"; host="${!h:-$FTP_SUNUCU}"
+            if [ -z "${!u}" ] || [ -z "${!p}" ]; then echo "$2: FTP bilgisi yok, atlandı"; return; fi
+            lftp -u "${!u}","${!p}" "$host" -e "set ftp:ssl-force true; mirror -R --only-newer --parallel=4 $2/dist/ public_html/; quit" && echo "$2 yüklendi" || echo "::warning::$2 yüklenemedi"
+          }
+          yukle CANKAYA cankayakulis.com
+          yukle ETIMESGUT etimesgutbulten.com
+          yukle GOLBASI golbasipostasi.com
+          yukle KECIOREN keciorengundem.com
+          yukle MAMAK mamaksondakika.com
+          yukle PURSAKLAR pursaklarpusula.com
+          yukle SINCAN sincankulis.com
