@@ -7,8 +7,13 @@
 name: Yenimahalle günlük yayın
 on:
   schedule:
-    - cron: '15 3 * * *'      # 06:15 TR: 4 yazı tek batch ile üretilir, 07/08/09/10 saatlerine zamanlanır
-    - cron: '1 4,5,6,7 * * *' # 07:01, 08:01, 09:01, 10:01 TR: sadece derle + yükle (zamanı gelen yazı yayına girer)
+    # GitHub zamanlayıcısı saat başlarında yoğunlukta çalıştırmaları atlayabiliyor; bu yüzden
+    # saat başı olmayan dakikalarda ve birden çok kez çalışır. Her çalıştırma güvenlidir:
+    # bugünün yazısı zaten varsa tekrar üretmez, yalnızca eksikleri tamamlar, derler ve yükler.
+    - cron: '17 2 * * *'          # 05:17 TR
+    - cron: '43 3 * * *'          # 06:43 TR
+    - cron: '7 4,5,6,7,8 * * *'   # 07:07 - 11:07 TR
+    - cron: '37 11,15 * * *'      # 14:37, 18:37 TR (yedek)
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -22,15 +27,10 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - name: İçerik üret ve derle
-        if: github.event.schedule != '1 4,5,6,7 * * *'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.HABERSITELERI }}
           TZ: Europe/Istanbul
         run: node _motor/gunluk-yayin.js yenimahalleajans.com
-      - name: Sadece derle (zamanlanmış yazıyı yayına al)
-        if: github.event.schedule == '1 4,5,6,7 * * *'
-        env: { TZ: Europe/Istanbul }
-        run: node _motor/build.js yenimahalleajans.com
       - name: Yeni içeriği depoya kaydet
         run: |
           git config user.name "yayin-botu"
