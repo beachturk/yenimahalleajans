@@ -1,10 +1,18 @@
 ---
+tarih: 2026-12-11 21:10
 baslik: Yenimahalle'de kışa hazırlık: Araç bakımı için 5 kontrol
 spot: Kış lastiği, antifriz ve akü kontrolü gibi basit adımlar, soğuk havalarda yolda kalma riskini azaltıyor. Kışa girmeden yapılması gerekenleri derledik.
 kategori: yasam
 yazar: haber-merkezi
 gorselAlt: Kış lastiği takılan bir otomobil (temsilî)
 etiketler: kış hazırlığı, araç bakımı, kış lastiği
+gorsel: /img/haber/yenimahallede-kis-lastigi-ve-arac-bakimi-rehberi.jpg
+gorselTemsili: evet
+gorselKaynak: syildiz26 / Wikimedia Commons (temsili)
+gorselKaynakUrl: https://commons.wikimedia.org/w/index.php?curid=54151261
+gorselYazar: syildiz26
+gorselLisans: CC BY-SA 3.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/3.0/
 ---
 Kış aylarında Yenimahalle'den şehir merkezine, Ostim ve İvedik sanayi bölgelerine ya da şehir dışına yola çıkan sürücüler için aracın kışa hazır olması büyük önem taşıyor. Yola çıkmadan önce yapılacak birkaç basit kontrol, soğuk havada yolda kalma ve kaza riskini önemli ölçüde azaltır.
 
