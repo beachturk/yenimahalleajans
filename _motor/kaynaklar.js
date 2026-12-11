@@ -158,6 +158,23 @@ async function nobetciEczaneler(S) {
   if (!e || e.aktif === false) return null;
   let html = '', url = '';
   const hatalar = [];
+  // Ankara Eczacı Odası listeyi sayfa açıldıktan sonra kendi JSON adresinden yüklüyor; önce onu dene.
+  const api = e.api || ([].concat(e.url).some((u) => /aeo\.org\.tr/.test(u)) ? 'https://www.aeo.org.tr/getPharmacies/{tarih}' : '');
+  if (api) {
+    const gun = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(new Date());
+    const u = api.replace('{tarih}', gun);
+    try {
+      const r = await fetch(u, { headers: { 'user-agent': UA, accept: 'application/json', 'x-requested-with': 'XMLHttpRequest', referer: [].concat(e.url)[0] }, signal: AbortSignal.timeout(ZAMAN_ASIMI) });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const j = await r.json();
+      // Her eczane kartı class="text" ile başlıyor; adres "İlçe/ANKARA" biçiminde.
+      const kartlar = String(j.html || '').split(/class="text"/).slice(1).map((k) => duzMetin('<x ' + k).replace(/Yol Tarifi[\s\S]*$/i, '').trim());
+      const ilce = new RegExp(`${S.ilce}\\s*/\\s*ANKARA`, 'i');
+      const liste = [...new Set(kartlar.filter((t) => /ECZANE/i.test(t) && ilce.test(t)).map((t) => t.slice(0, 300)))];
+      if (liste.length) return { kaynak: e.ad, url: [].concat(e.url)[0], liste: liste.slice(0, 20) };
+      hatalar.push(`${u}: ilçede eczane yok`);
+    } catch (x) { hatalar.push(`${u}: ${x.message}`); }
+  }
   for (const u of [].concat(e.url)) { try { html = await getir(u); url = u; break; } catch (x) { hatalar.push(`${u}: ${x.message}`); } }
   if (!html) throw new Error(hatalar.join(' | '));
   const bloklar = [...html.matchAll(/<(tr|li|div|article)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map((m) => duzMetin(m[2]))

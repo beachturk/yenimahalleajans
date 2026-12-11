@@ -74,7 +74,7 @@ async function tekIste(params) {
   if (!r.ok) throw new Error(`Yapay zekâ isteği başarısız: ${r.status} ${(await r.text()).slice(0, 200)}`);
   return (await r.json()).content.map((c) => c.text || '').join('');
 }
-const aiParams = (istem, ai) => ({ model: ai.model || process.env.AI_MODEL || 'claude-haiku-5-5', max_tokens: ai.maxToken || 2500, messages: [{ role: 'user', content: istem }] });
+const aiParams = (istem, ai) => ({ model: ai.model || process.env.AI_MODEL || 'claude-haiku-5-5', max_tokens: Math.max(ai.maxToken || 0, 8000) /* düşük sınır yazıyı yarıda kesip JSON'u bozuyordu; yalnızca kullanılan token ücretlenir */, messages: [{ role: 'user', content: istem }] });
 async function yapayZekaIste(istem, ai) { return (await topluIste([istem], ai))[0]; }
 // Birden çok istemi tek seferde gönderir. ai.batch=true ise hepsi tek bir Message Batch olur (yaklaşık yarı fiyat).
 // Dönen dizide her eleman çözülmüş JSON ya da Error'dur.
