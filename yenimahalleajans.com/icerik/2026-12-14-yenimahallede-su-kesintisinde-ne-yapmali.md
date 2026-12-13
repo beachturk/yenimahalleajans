@@ -1,4 +1,5 @@
 ---
+tarih: 2026-12-14 10:00
 baslik: Yenimahalle'de su kesintisi: Önceden ve kesinti sırasında yapılması gerekenler
 spot: Planlı ya da arıza kaynaklı su kesintilerinde birkaç basit hazırlık günlük hayatı kolaylaştırıyor. Kesinti bilgisine nereden ulaşılır, neler yapılmalı?
 kategori: yasam
