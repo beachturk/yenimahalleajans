@@ -262,3 +262,7 @@ figcaption{font-size:.8rem;color:var(--soluk);margin-top:6px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.kart .g img{transition:none}}
 @media print{.ust,.menu,.alt,.paylas,.yan,.demo-uyari{display:none}}
+
+/* Tanıtım (sponsorlu) içerik etiketi */
+.tanitim-et{display:inline-block;margin-left:.4rem;padding:.1rem .45rem;border-radius:3px;background:#fff4d6;color:#7a5400;border:1px solid #e8c766;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle}
+.tanitim-not{margin:0 0 1rem;padding:.6rem .8rem;border-left:4px solid #e8c766;background:#fffaf0;font-size:.9rem;color:#5c4a1a}

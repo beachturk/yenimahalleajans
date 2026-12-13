@@ -70,7 +70,10 @@ function build(domain, simdi = new Date()) {
       etiketler: d.etiketler || [],
       url: `/haber/${slug}/`,
       kelime: md.text.split(/\s+/).length,
+      // Tanıtım (sponsorlu) içerik: "tanitim: evet". Etiketlenir, dış bağlantılar rel="sponsored" olur, Google News haritasına girmez.
+      tanitim: d.tanitim === 'evet',
     };
+    if (h.tanitim) md.html = md.html.replace(/<a href="(https?:[^"]*)" rel="noopener"/g, '<a href="$1" rel="sponsored noopener"');
     if (h.baslik.length > 110) uyarilar.push(`${ad}: başlık 110 karakteri aşıyor (${h.baslik.length}).`);
     if (h.spot.length > 160) uyarilar.push(`${ad}: spot 160 karakterden uzun, arama sonucunda kesilebilir.`);
     if (h.kelime < 180) uyarilar.push(`${ad}: içerik kısa (${h.kelime} kelime). Zayıf içerik indekslemeyi zorlaştırır.`);
@@ -118,7 +121,7 @@ function build(domain, simdi = new Date()) {
   };
   const kart = (h, { seviye = 3, buyuk = false, oncelik = false, spot = true, kaplama = false, gorselsiz = false } = {}) => {
     const meta = `<time class="meta" datetime="${L.isoTR(h.tarih)}">${L.trDate(h.tarih)}</time>`;
-    const katEt = `<a class="kat-et" href="/kategori/${h.kategori.slug}/">${esc(h.kategori.ad)}</a>`;
+    const katEt = `<a class="kat-et" href="/kategori/${h.kategori.slug}/">${esc(h.kategori.ad)}</a>${h.tanitim ? '<span class="tanitim-et">Tanıtım</span>' : ''}`;
     const bas = `<h${seviye}><a href="${h.url}">${esc(h.baslik)}</a></h${seviye}>`;
     if (gorselsiz) return `<article class="kart metin">${katEt}${bas}${spot ? `<p>${esc(h.spot)}</p>` : ''}${meta}</article>`;
     const g = `<a class="g" href="${h.url}" tabindex="-1" aria-hidden="true">${img(h, buyuk, oncelik)}</a>`;
@@ -198,7 +201,7 @@ ${DZ.footer()}
     const ilgili = haberler.filter((x) => x !== h && x.kategori === h.kategori).concat(haberler.filter((x) => x !== h && x.kategori !== h.kategori)).slice(0, 3);
     const paylasUrl = encodeURIComponent(U(h.url)), paylasT = encodeURIComponent(h.baslik);
     const basBlok = `<header class="haber-bas">
-<a class="kat-et" href="/kategori/${h.kategori.slug}/">${esc(h.kategori.ad)}</a>
+<a class="kat-et" href="/kategori/${h.kategori.slug}/">${esc(h.kategori.ad)}</a>${h.tanitim ? '<span class="tanitim-et">Tanıtım</span>' : ''}
 <h1>${esc(h.baslik)}</h1>
 <p class="spot">${esc(h.spot)}</p>
 <div class="kunye-satir">
@@ -220,6 +223,7 @@ ${+h.guncelleme !== +h.tarih ? `<span>Güncelleme: <time datetime="${L.isoTR(h.g
 ${icBas}
 ${icGorsel}
 ${h.md.headings.length >= 3 ? `<details class="icindekiler"><summary>Haberin başlıkları</summary><ol>${h.md.headings.map((x) => `<li><a href="#${x.id}">${esc(x.text)}</a></li>`).join('')}</ol></details>` : ''}
+${h.tanitim ? '<p class="tanitim-not"><strong>Tanıtım:</strong> Bu içerik, adı geçen firmanın tanıtımı amacıyla yayımlanmıştır.</p>' : ''}
 <div class="govde">${h.md.html}</div>
 ${h.etiketler.length ? `<ul class="etiketler" aria-label="Etiketler">${h.etiketler.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
 <div class="paylas" aria-label="Paylaş">
@@ -236,7 +240,7 @@ ${ilgili.length ? `<section class="bolum"><div class="bolum-bas"><h2>İlgili Hab
 </div>${yanSutun(h)}</div>`;
     const ld = [
       {
-        '@type': 'NewsArticle', '@id': U(h.url + '#haber'),
+        '@type': h.tanitim ? 'Article' : 'NewsArticle', '@id': U(h.url + '#haber'),
         mainEntityOfPage: { '@type': 'WebPage', '@id': U(h.url) },
         headline: h.baslik.slice(0, 110), description: h.spot,
         image: [...(/\.svg$/i.test(h.gorsel) ? [{ '@type': 'ImageObject', url: U(varsayilanGorsel), width: 1200, height: 675 }] : []), { '@type': 'ImageObject', url: U(h.gorsel), width: 1200, height: 675, caption: h.gorselAlt, ...(h.gorselLisansUrl ? { license: h.gorselLisansUrl, acquireLicensePage: h.gorselKaynakUrl, creditText: h.gorselKaynak, creator: { '@type': 'Person', name: h.gorselYazar || h.gorselKaynak } } : {}) }],
@@ -383,7 +387,7 @@ Sitemap: ${U('/sitemap-news.xml')}
   const kurumsal = fs.readdirSync(kurumsalDir).filter((f) => f.endsWith('.md')).map((f) => `/${path.basename(f, '.md')}/`);
   if (haberler.some((h) => h.gorselLisans)) kurumsal.push('/gorsel-kaynaklari/');
   L.write(path.join(OUT, 'sitemap-sayfalar.xml'), urlset('', sabit.map((p) => urlE(U(p), sonGuncelleme)).join('') + kurumsal.map((p) => urlE(U(p))).join('')));
-  const yeni = haberler.filter((h) => !h.servis && simdi - h.tarih <= NEWS_SAAT * 3600 * 1000).slice(0, 1000);
+  const yeni = haberler.filter((h) => !h.servis && !h.tanitim && simdi - h.tarih <= NEWS_SAAT * 3600 * 1000).slice(0, 1000);
   L.write(path.join(OUT, 'sitemap-news.xml'), urlset(' xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"',
     yeni.map((h) => urlE(U(h.url), null, `<news:news><news:publication><news:name>${xmlEsc(S.name)}</news:name><news:language>tr</news:language></news:publication><news:publication_date>${L.isoTR(h.tarih)}</news:publication_date><news:title>${xmlEsc(h.baslik)}</news:title></news:news>`)).join('')));
   L.write(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['sitemap-news.xml', 'sitemap-haberler.xml', 'sitemap-sayfalar.xml'].map((s) => `<sitemap><loc>${U('/' + s)}</loc><lastmod>${sonGuncelleme}</lastmod></sitemap>`).join('\n')}\n</sitemapindex>\n`);
