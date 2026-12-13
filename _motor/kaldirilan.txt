@@ -1,0 +1,15 @@
+# Yayından kaldırılan haberler: satır başına "alanadi/slug".
+# Haber dosyası depoda kalır (kaynak bağlantısı tekrar kullanılmasın diye) ama derlemede yayımlanmaz;
+# sunucudaki eski sayfanın yerine "kaldırıldı" sayfası (noindex + ana sayfaya yönlendirme) yazılır.
+# 2026-12-14: kaynak sayfasında haber metni olmayan (yalnızca başlık, menü, çerez metni) otomatik haberler.
+yenimahalleajans.com/yenimahalle-sosyal-guvenlik-merkezi-denetim-sayfasi-sitede-yer-aldi
+yenimahalleajans.com/yenimahalle-kaymakamligi-sehit-aile-yakini-ziyareti-sayfasini-yayimladi
+yenimahalleajans.com/yenimahalle-kaymakamliginin-halk-egitim-kurslarina-ziyaret-sayfasi
+golbasipostasi.com/golbasi-belediyesinden-bosnak-vatandasimiz-icin-rahmet-mesaji
+golbasipostasi.com/golbasi-belediyesinin-19-mayis-sayfasinda-etkinlik-ayrintisi-yer-almadi
+golbasipostasi.com/golbasi-belediyesi-zeydan-karalara-gecmis-olsun-ziyaretini-duyurdu
+mamaksondakika.com/mamak-kaymakami-mehmet-nebi-kayaya-ziyaret-ankara-kulubu-mamakli-segmenler
+mamaksondakika.com/mamak-kaymakami-kaya-ve-esi-zeynep-kaya-sehit-ailelerini-ziyaret-etti
+mamaksondakika.com/mamakta-bu-haftaki-anne-egitimlerinin-adresi-vehbi-dincerler-ortaokulu
+pursaklarpusula.com/pursaklar-kaymakami-uzeyir-aziz-ozeren-ilcedeki-gorevine-basladi
+pursaklarpusula.com/pursaklar-kaymakami-esengul-korkmaz-cicekliden-29-ekim-100-yil-mesaji

@@ -37,6 +37,11 @@ function build(domain, simdi = new Date()) {
   const statikVar = (p) => fs.existsSync(path.join(DIR, 'statik', p));
   const varsayilanGorsel = '/img/varsayilan.jpg';
   if (!statikVar(varsayilanGorsel)) uyarilar.push('statik/img/varsayilan.jpg yok: paylaşım görseli eksik kalır.');
+  // Yayından kaldırılan haberler (_motor/kaldirilan.txt, satır başına "alanadi/slug"). Dosyası silinmez ki kaynak
+  // bağlantısı "kullanıldı" sayılmaya devam etsin ve aynı boş sayfa tekrar habere çevrilmesin.
+  const kaldirilanDosya = path.join(__dirname, 'kaldirilan.txt');
+  const kaldirilan = new Set((fs.existsSync(kaldirilanDosya) ? fs.readFileSync(kaldirilanDosya, 'utf8') : '').split(/\r?\n/)
+    .map((x) => x.trim()).filter((x) => x.startsWith(`${domain}/`)).map((x) => x.slice(domain.length + 1)));
 
   // ---------- İçerik ----------
   const haberler = [];
@@ -50,6 +55,7 @@ function build(domain, simdi = new Date()) {
     if (!kat[d.kategori]) uyarilar.push(`${ad}: bilinmeyen kategori "${d.kategori}".`);
     const md = L.markdown(body);
     const slug = d.slug || L.slugify(ad.replace(/^\d{4}-\d{2}-\d{2}-/, ''));
+    if (kaldirilan.has(slug)) continue; // yayından kaldırıldı (_motor/kaldirilan.txt)
     let gorsel = d.gorsel && statikVar(d.gorsel) ? d.gorsel : varsayilanGorsel;
     if (gorsel === varsayilanGorsel && S.otomatikKapak !== false) {
       const kp = `/img/kapak/${slug}.svg`, kk = kat[d.kategori] || S.kategoriler[0];
@@ -354,6 +360,13 @@ ${toplam > 1 ? `<nav class="sayfalama" aria-label="Sayfalar">${onceki ? `<a href
   // 404
   sayfa({ yol: '/404.html', baslik: 'Sayfa bulunamadı', aciklama: 'Aradığınız sayfa bulunamadı.', robots: 'noindex,follow',
     govde: `<h1 class="sayfa-bas">Sayfa bulunamadı</h1><p class="sayfa-aciklama">Aradığınız haber kaldırılmış ya da adresi değişmiş olabilir.</p>${haberler.length ? `<div class="izgara">${haberler.slice(0, 6).map((x) => kart(x, { seviye: 2 })).join('')}</div>` : ''}` });
+
+  // Kaldırılan haberler: FTP yüklemesi sunucudaki eski dosyayı silmediği için yerine noindex + ana sayfaya yönlendiren sayfa yazılır.
+  for (const sl of kaldirilan) {
+    if (!/^[a-z0-9-]+$/.test(sl) || fs.existsSync(path.join(OUT, 'haber', sl))) continue;
+    fs.mkdirSync(path.join(OUT, 'haber', sl), { recursive: true });
+    fs.writeFileSync(path.join(OUT, 'haber', sl, 'index.html'), `<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Haber yayından kaldırıldı | ${esc(S.name)}</title><link rel="canonical" href="${S.url}/"><meta http-equiv="refresh" content="0; url=/"></head><body><p>Bu haber yayından kaldırıldı. <a href="/">${esc(S.name)} ana sayfasına dönün</a>.</p></body></html>`);
+  }
 
   // ---------- Statik dosyalar ----------
   for (const f of L.walk(path.join(DIR, 'statik'))) {

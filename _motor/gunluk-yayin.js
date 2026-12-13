@@ -134,6 +134,18 @@ ${kaynak ? `\n*Kaynak: ${kaynak.kaynakAd}, [${temiz(kaynak.baslik)}](${kaynak.li
 const KURALLAR = (S) => `Kurallar: başlık 60-90 karakter ve ilçe adını içersin; spot 120-155 karakter; gövde en az 3 adet "## " ara başlık içersin; paragraflar kısa olsun; kategori şu listeden biri olsun: ${S.kategoriler.map((k) => k.slug).join(', ')}.
 YALNIZCA şu JSON'u döndür: {"baslik":"","spot":"","kategori":"","etiketler":["",""],"gorselAlt":"","gorselAra":"konuyu anlatan 2-4 kelimelik İNGİLİZCE stok fotoğraf arama ifadesi (kişi veya kurum adı yok, ör. \"school classroom\")","govde":"markdown"}`;
 
+// Boş kaynak koruması: yapay zekâ "atla" dediyse ya da yazdığı metin kaynağın içeriksizliğini anlatıyorsa
+// ("... sayfası yayımlandı", "ayrıntılar yer almıyor", çerez/menü metni) haber yayımlanmaz ve bağlantı bir daha denenmez.
+const BOS_BASLIK = /(sayfa(sı|si|sını|sini|da|sında)?\s[^.]{0,40}?(yayımla|yayınla|yer al|sitede)|ayrıntı(sı|ları|lara|lar)?\s+([^.]{0,25}\s)?(yer alm|yer verilm|bulunm|paylaşılm|verilm)|(bilgi|içerik|ayrıntı)\s+(bulunmuyor|bulunmadı|yer almıyor|yer almadı|paylaşılmadı))/i;
+const BOS_GOVDE = /(çerez|gizlilik politika|erişilebilirlik|menü|hizmet bağlantı|tam metnine ulaşılamadı)/i;
+const EKSIK = /(yer almıyor|yer almadı|bulunmuyor|bulunmadı|belirtilmiyor|belirtilmedi|paylaşılmadı|yer verilmedi|ulaşılamadı|açıklanmadı)/gi;
+const bosHaberMi = (y) => !!y.atla || BOS_BASLIK.test(`${y.baslik || ''} ${y.spot || ''}`) || BOS_GOVDE.test(y.govde || '') || (String(y.govde || '').match(EKSIK) || []).length >= 5;
+const ATLANAN = (dir) => path.join(dir, 'kuyruk', '.atlanan-kaynaklar.txt');
+const atlananlar = (dir) => (fs.existsSync(ATLANAN(dir)) ? fs.readFileSync(ATLANAN(dir), 'utf8').split('\n').map((x) => x.trim()).filter(Boolean) : []);
+const atlananEkle = (dir, url) => { try { fs.mkdirSync(path.dirname(ATLANAN(dir)), { recursive: true }); fs.appendFileSync(ATLANAN(dir), `${url}\n`); } catch (e) { /* yazılamazsa bir sonraki çalıştırmada yine elenir */ } };
+// Yayından kaldırılan haberler (_motor/kaldirilan.txt): bugünün haber sayısına katılmaz.
+const kaldirilanlar = () => { const p = path.join(__dirname, 'kaldirilan.txt'); return fs.existsSync(p) ? fs.readFileSync(p, 'utf8').split(/\r?\n/).map((x) => x.trim()).filter(Boolean) : []; };
+
 // Gerçek bir kaynak duyurudan özgün haber
 function kaynakIstem(S, aday) {
   return `Sen ${S.name} adlı, Ankara ${S.ilce} odaklı yerel haber sitesinin editörüsün. Türkçe, AP tarzı, tarafsız ve sade yaz.
@@ -144,6 +156,7 @@ Aşağıdaki RESMÎ KAYNAK metnini temel alarak ÖZGÜN bir haber yaz.
 - Metnin ilk paragrafında kaynağı adıyla belirt (ör. "${aday.kaynakAd}'nın açıklamasına göre").
 - Haberin ${S.ilce} ile bağlantısını (mahalle, hizmet, etki) kaynakta yazdığı kadarıyla öne çıkar.
 - Kaynak metin yetersizse, haberi kısa tut (250-400 kelime). Yeterliyse 400-700 kelime.
+- Kaynakta gerçekleşmiş ya da duyurulan somut bir olay, karar veya hizmet bilgisi yoksa (yalnızca başlık, menü, çerez/KVKK metni, hizmet bağlantıları ya da "ayrıntı yok" durumu) HABER YAZMA; yalnızca {"atla":true,"neden":"kısa açıklama"} döndür. Bir sayfanın yayımlanmasını, sitede yer almasını ya da içeriğinin eksik olmasını asla haber konusu yapma.
 
 KAYNAK: ${aday.kaynakAd}
 BAŞLIK: ${aday.baslik}
@@ -310,7 +323,7 @@ YALNIZCA şu JSON'u döndür: {"baslik":"","spot":"","govde":"markdown"}`;
 
 function bugunHaberSayisi(dir) {
   const gun = bugunTR();
-  return fs.readdirSync(path.join(dir, 'icerik')).filter((f) => f.endsWith('.md') && f.startsWith(gun)).filter((f) => {
+  return fs.readdirSync(path.join(dir, 'icerik')).filter((f) => f.endsWith('.md') && f.startsWith(gun) && !kaldirilanlar().includes(`${path.basename(dir)}/${f.slice(11, -3)}`)).filter((f) => {
     const { data } = L.parseFrontMatter(fs.readFileSync(path.join(dir, 'icerik', f), 'utf8'));
     return data.taslak !== 'evet' && data.tur !== 'servis' && data.tur !== 'bulten';
   }).length;
@@ -350,6 +363,7 @@ async function indexNow(S, urller) {
       let adaylar = [];
       if (mevcut < hedefSayi && aiVar && (S.kaynaklar || []).length) {
         const kullanilan = new Set(sonYayinlar(dir, 300).map((x) => x.kaynakUrl).filter(Boolean));
+        atlananlar(dir).forEach((u) => kullanilan.add(u));
         adaylar = await K.adaylariTopla(S, kullanilan, { enFazla: hedefSayi - mevcut, log: console.log });
       }
       // 2) Hepsini yapay zekâya tek seferde (batch) yazdır
@@ -365,6 +379,7 @@ async function indexNow(S, urller) {
       for (let j = 0; j < adaylar.length; j++) {
         const aday = adaylar[j], y = yanitlar[servisler.length + j];
         if (!y || y instanceof Error) { console.log(`  ⚠ ${d}: ${aday.link} için haber yazılamadı (${y && y.message})`); continue; }
+        if (bosHaberMi(y)) { console.log(`  ⚠ ${d}: ${aday.link} atlandı, kaynakta haber yok (${temiz(y.neden || y.baslik).slice(0, 120)})`); atlananEkle(dir, aday.link); continue; }
         try { const r = await kaynakSonuc(dir, S, aday, y); yeniler.push(r); if (!r.taslak) mevcut++; console.log(`• ${d}: kaynaklı haber (${aday.kaynakAd}) → ${r.dosya}${r.taslak ? ' (taslak)' : ''}`); } catch (e) { console.log(`  ⚠ ${d}: ${aday.link} yazılamadı (${e.message})`); }
       }
       if (mevcut === 0) {

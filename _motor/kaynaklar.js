@@ -112,6 +112,38 @@ async function kaynaktanOgeler(k) {
   throw new Error(hatalar.join(' | '));
 }
 
+// Kaynak sayfada habere dönüştürülebilecek gerçek metin var mı? Çerez/KVKK metni, erişilebilirlik araçları,
+// menü ve hizmet bağlantısı listeleri atılır; geriye yalnızca haber cümleleri kalır. Böylece içeriği olmayan
+// sayfalar için "X sayfası yayımlandı / sitede yer aldı" türü boş haberler yazılmaz.
+const KALIP = /(cerez|cookie|kisisel veri|kvkk|6698|gizlilik|aydinlatma metni|erisilebilirlik|yazi boyutu|kontrast|ekran okuyucu|yerel depolama|tarayici|haklari saklidir|ruhsati icin gerekli|gerekli evrak|site haritasi|resmi (web|internet) sitesi|e ?bulten|copyright)/;
+function anlamliMetin(metin, baslik = '') {
+  const b = sade(baslik).replace(/[^a-z0-9]+/g, ' ').trim();
+  const goruldu = new Set();
+  const cumleTamam = (c) => {
+    const s = sade(c);
+    const kelimeler = c.split(' ').filter((w) => /[a-zçğıöşüâîû]/i.test(w));
+    const buyuk = kelimeler.filter((w) => /^["'“‘(]?[A-ZÇĞİÖŞÜ]/.test(w)).length;
+    if (c.length < 40 || kelimeler.length < 6 || KALIP.test(s)) return false;
+    return buyuk / kelimeler.length <= 0.6; // Büyük harfle başlayan kelimeler çoğunluktaysa menü/başlık listesidir
+  };
+  const satirlar = [];
+  for (const satir of String(metin || '').split('\n')) {
+    const tutulan = satir.replace(/\s+/g, ' ').trim().split(/(?<=[.!?…])\s+(?=["'“(]?[A-ZÇĞİÖŞÜ0-9])/).filter(cumleTamam).join(' ');
+    const a = sade(tutulan).replace(/[^a-z0-9]+/g, ' ').trim();
+    if (tutulan.length < 60 || goruldu.has(a) || (b && b.includes(a))) continue;
+    goruldu.add(a);
+    satirlar.push(tutulan);
+  }
+  return satirlar.join('\n');
+}
+// Kaynak tarihi çok eskiyse (ör. geçmiş yılların kutlama mesajları) ya da başlıktaki en yeni yıl geçmiş bir yılsa atlanır.
+function eskiMi(o, d, gun = 60) {
+  const t = Date.parse((d && d.tarih) || o.tarih || '');
+  if (!Number.isNaN(t) && Date.now() - t > gun * 864e5) return true;
+  const yillar = (String(o.baslik || '').match(/\b(19|20)\d{2}\b/g) || []).map(Number);
+  return yillar.length > 0 && Math.max(...yillar) < new Date().getFullYear();
+}
+
 // Tüm kaynaklardan, ilçeyle ilgili ve daha önce kullanılmamış adayları toplar.
 // Dönen her aday: { kaynakAd, baslik, link, ozet, metin }
 async function adaylariTopla(S, kullanilan = new Set(), { enFazla = 5, log = () => {} } = {}) {
@@ -132,8 +164,10 @@ async function adaylariTopla(S, kullanilan = new Set(), { enFazla = 5, log = () 
       try { detaySayisi++; d = await detayGetir(o.link); } catch (e) { continue; }
       if (!ilgili) ilgili = icerirMi(d.metin, kelimeler);
       if (!ilgili) continue;
-      const metin = [o.ozet, d.aciklama, d.metin].filter(Boolean).join('\n').trim();
-      if (metin.length < 150) continue; // Üzerine haber yazılamayacak kadar kısa
+      // Menü, çerez/KVKK, erişilebilirlik ve hizmet listesi satırları atılır; geriye gerçek haber cümleleri kalmalı.
+      const metin = anlamliMetin([o.ozet, d.aciklama, d.metin].filter(Boolean).join('\n'), o.baslik);
+      if (metin.length < (k.enAzMetin || 200)) { log(`  · ${k.ad}: "${o.baslik.slice(0, 70)}" atlandı (sayfada haber metni yok)`); continue; }
+      if (eskiMi(o, d, k.enEskiGun || 60)) { log(`  · ${k.ad}: "${o.baslik.slice(0, 70)}" atlandı (eski tarihli)`); continue; }
       adaylar.push({ kaynakAd: k.ad, baslik: o.baslik, link: o.link, ozet: o.ozet, metin: metin.slice(0, 6000), kategori: k.kategori, gorsel: d.gorsel || '' });
     }
   }
