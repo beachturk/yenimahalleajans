@@ -97,7 +97,7 @@ function build(domain, simdi = new Date()) {
     h.noindex = h.robots === 'noindex' || (h.servis && simdi - h.tarih > SERVIS_GUN * 864e5);
   }
   const bugunServis = (h) => h.servis && simdi - h.tarih <= 864e5;
-  const vitrin = tumHaberler.filter((h) => !h.servis).concat(tumHaberler.filter(bugunServis));
+  const vitrin = tumHaberler.filter((h) => !h.servis || bugunServis(h)).sort((a, b) => b.tarih - a.tarih); // tarih sırası korunur (servis yazıları sona eklenmesin)
   haberler.splice(0, haberler.length, ...vitrin);
 
   // ---------- Yapı taşları ----------
