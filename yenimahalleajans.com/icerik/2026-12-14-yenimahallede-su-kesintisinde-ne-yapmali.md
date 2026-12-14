@@ -6,6 +6,13 @@ kategori: yasam
 yazar: haber-merkezi
 gorselAlt: Musluktan akan su (temsilî)
 etiketler: Yenimahalle su kesintisi, ASKİ, su arızası, ALO 185
+gorsel: /img/haber/yenimahallede-su-kesintisinde-ne-yapmali.jpg
+gorselTemsili: evet
+gorselKaynak: Antiller / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/45641734@N08/5919051025
+gorselYazar: Antiller
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Ankara'da içme suyu hizmetini ASKİ Genel Müdürlüğü yürütüyor. Şebekedeki bakım, onarım ve yeni hat çalışmaları nedeniyle Yenimahalle'nin farklı mahallelerinde zaman zaman planlı su kesintileri yapılabiliyor; beklenmedik arızalar da plansız kesintilere yol açabiliyor. Kesintiye hazırlıklı olmak, özellikle çocuklu, yaşlı ya da hasta bireylerin bulunduğu evlerde büyük kolaylık sağlıyor.
 
