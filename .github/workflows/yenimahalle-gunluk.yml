@@ -36,7 +36,7 @@ jobs:
           git config user.name "yayin-botu"
           git config user.email "yayin-botu@users.noreply.github.com"
           git add -A yenimahalleajans.com/icerik yenimahalleajans.com/kuyruk yenimahalleajans.com/statik
-          git diff --cached --quiet || git commit -m "Günlük yayın $(date +%F)" && git push
+          git diff --cached --quiet || { git commit -m "Günlük yayın $(date +%F)" && git pull --rebase && git push; }
       - name: cPanel'e yükle (FTPS)
         env:
           FTP_SUNUCU: ${{ secrets.FTP_SUNUCU }}
