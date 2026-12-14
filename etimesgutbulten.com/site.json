@@ -119,7 +119,7 @@
     "aktif": true,
     "yazar": "haber-merkezi"
   },
-  "gunlukHaber": 1,
+  "gunlukHaber": 3,
   "servisIndeksGun": 2,
   "yayinSaatleri": {
     "hava-durumu": "07:00",
