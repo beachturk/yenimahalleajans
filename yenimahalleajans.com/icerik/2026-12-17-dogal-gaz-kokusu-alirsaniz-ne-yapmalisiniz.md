@@ -1,10 +1,18 @@
 ---
+tarih: 2026-12-17 10:00
 baslik: Yenimahalle'de doğal gaz kokusu alırsanız ne yapmalısınız? 187 hattı ve güvenlik adımları
 spot: Doğal gaz kaçağı şüphesinde yapılacak doğru hareketler hayat kurtarıyor. Kokuyu fark ettiğinizde atmanız gereken adımları ve kaçınmanız gerekenleri derledik.
 kategori: yasam
 yazar: haber-merkezi
 gorselAlt: Doğal gaz sayacı (temsilî)
 etiketler: Yenimahalle doğal gaz, 187 doğal gaz acil, gaz kaçağı, Başkentgaz
+gorsel: /img/haber/dogal-gaz-kokusu-alirsaniz-ne-yapmalisiniz.jpg
+gorselTemsili: evet
+gorselKaynak: NTSBgov / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/68618467@N03/52358210485
+gorselYazar: NTSBgov
+gorselLisans: Kamu malı
+gorselLisansUrl: https://creativecommons.org/publicdomain/mark/1.0/
 ---
 Ankara'da doğal gaz dağıtım hizmetini Başkentgaz yürütüyor. Kış aylarında kullanımın artmasıyla birlikte kaçak şüphesi durumunda nasıl davranılacağını bilmek her hanenin sorumluluğu. Doğal gaz normalde kokusuzdur; kaçakların fark edilebilmesi için gaza özel bir koku katılır.
 
