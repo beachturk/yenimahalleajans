@@ -1,10 +1,18 @@
 ---
+tarih: 2026-12-20 10:00
 baslik: Yenimahalle'de kış uyarısı: Karbonmonoksit zehirlenmesine karşı 6 önlem
 spot: Soba, şofben ve kombi kaynaklı karbonmonoksit zehirlenmeleri kış aylarında artıyor. Renksiz ve kokusuz bu gaza karşı alınabilecek basit önlemleri derledik.
 kategori: saglik
 yazar: haber-merkezi
 gorselAlt: Kombi ve baca bağlantısı (temsilî)
 etiketler: Yenimahalle, karbonmonoksit, soba zehirlenmesi, kış, sağlık
+gorsel: /img/haber/sobali-ve-kombili-evlerde-karbonmonoksit-onlemleri.jpg
+gorselTemsili: evet
+gorselKaynak: roger4336 / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/24736216@N07/8235227978
+gorselYazar: roger4336
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Karbonmonoksit, yakıtın tam yanmaması sonucu ortaya çıkan, renksiz ve kokusuz bir gazdır. Fark edilmesi zor olduğu için özellikle kapalı ve iyi havalandırılmayan ortamlarda ciddi sağlık sorunlarına yol açabilir. Kış aylarında Yenimahalle'de de soba, şofben ve kombi kullanan haneler için dikkat edilmesi gereken noktaları sıraladık.
 
