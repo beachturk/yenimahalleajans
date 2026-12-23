@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif" role="img" aria-label="Yenimahalle hava durumu 23 Aralık 2026: Gün kapalı, geceleri don riski var">
+<defs><linearGradient id="g" gradientTransform="rotate(75 .5 .5)"><stop offset="0" stop-color="#4d7c0f"/><stop offset="1" stop-color="#1a2e05"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><circle cx="210" cy="335" r="272" fill="#fff" opacity="0.06"/><circle cx="146" cy="318" r="92" fill="#fff" opacity="0.06"/><circle cx="59" cy="376" r="250" fill="#fff" opacity="0.08"/><circle cx="720" cy="389" r="97" fill="#fff" opacity="0.05"/><circle cx="208" cy="529" r="132" fill="#fff" opacity="0.05"/>
+<text x="600" y="342.6666666666667" font-size="128" font-weight="900" fill="#fff" fill-opacity=".92" text-anchor="middle" letter-spacing="4">YAŞAM</text>
+<rect x="540" y="382.6666666666667" width="120" height="8" rx="4" fill="#c8102e"/>
+<text x="600" y="442.6666666666667" font-size="26" fill="#fff" fill-opacity=".75" text-anchor="middle">Yenimahalle Ajans · 23 Aralık 2026</text>
+</svg>
