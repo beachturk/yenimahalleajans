@@ -8,6 +8,13 @@ gorselAlt: Keçiören nöbetçi eczaneler 23 Aralık 2026 Çarşamba: Bugün han
 etiketler: Keçiören nöbetçi eczane, Ankara nöbetçi eczane
 slug: kecioren-nobetci-eczaneler-2026-12-23
 tur: servis
+gorsel: /img/haber/kecioren-nobetci-eczaneler-2026-12-23.jpg
+gorselTemsili: evet
+gorselKaynak: e-MagineArt.com / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/50382026@N06/4742089272
+gorselYazar: e-MagineArt.com
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 ## Bugün nöbet tutan eczaneler
 
