@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif" role="img" aria-label="Atatürk’ün Ankara’ya gelişinin 107. yılı Keçiören’de coşkuyla kutlandı">
+<defs><linearGradient id="g" gradientTransform="rotate(44 .5 .5)"><stop offset="0" stop-color="#be185d"/><stop offset="1" stop-color="#3b0a24"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><circle cx="226" cy="98" r="83" fill="#fff" opacity="0.07"/><circle cx="677" cy="648" r="136" fill="#fff" opacity="0.05"/><circle cx="296" cy="322" r="178" fill="#fff" opacity="0.05"/><circle cx="1115" cy="390" r="161" fill="#fff" opacity="0.05"/><circle cx="846" cy="295" r="285" fill="#fff" opacity="0.07"/>
+<text x="600" y="332" font-size="96" font-weight="900" fill="#fff" fill-opacity=".92" text-anchor="middle" letter-spacing="4">KÜLTÜR-SANAT</text>
+<rect x="540" y="372" width="120" height="8" rx="4" fill="#8c1c13"/>
+<text x="600" y="432" font-size="26" fill="#fff" fill-opacity=".75" text-anchor="middle">Keçiören Gündem · 24 Aralık 2026</text>
+</svg>
