@@ -9,6 +9,13 @@ gorselAra: elderly fans stadium
 etiketler: Keçiören, Keçiören Belediyesi, Konukevi, Galatasaray, sosyal etkinlik
 kaynakUrl: https://www.kecioren.bel.tr/kecioren_belediyesi_konukevi_sakinleri_galatasaray_macini_tribunden_izledi-3548-haber.html
 kaynakAd: Keçiören Belediyesi
+gorsel: /img/haber/kecioren-konukevi-sakinleri-galatasaray-macini-tribunden-izledi.jpg
+gorselTemsili: evet
+gorselKaynak: infomatique / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/80824546@N00/5702719524
+gorselYazar: infomatique
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Keçiören Belediyesi'nin açıklamasına göre belediye, konukevinde kalan yaş almış vatandaşlara yönelik sosyal ve kültürel etkinlikler kapsamında Galatasaray-Alanyaspor karşılaşmasına bir maç gezisi düzenledi.
 

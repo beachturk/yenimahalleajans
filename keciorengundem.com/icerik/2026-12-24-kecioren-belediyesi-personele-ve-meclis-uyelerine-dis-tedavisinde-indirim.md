@@ -9,6 +9,13 @@ gorselAra: dental clinic chair
 etiketler: Keçiören Belediyesi, Mutlu Dent, diş sağlığı, indirim protokolü, Keçiören
 kaynakUrl: https://www.kecioren.bel.tr/kecioren_belediye_baskanligimizda_calisan_personel_ve_meclis_uyelerine_yonelik_mutlu_dent_agiz_ve_dis_sagligi_poliklinikleri__kecioren__mamak_ve_altindag_subesi__ile_indirim_pr-692-duyuru.html
 kaynakAd: Keçiören Belediyesi
+gorsel: /img/haber/kecioren-belediyesi-personele-ve-meclis-uyelerine-dis-tedavisinde-indirim.jpg
+gorselTemsili: evet
+gorselKaynak: prague.czech.photo / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/99424477@N04/21081504314
+gorselYazar: prague.czech.photo
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Keçiören Belediyesi'nin duyurusuna göre belediye, Belediye Başkanlığı'nda çalışan personel ile meclis üyelerine yönelik olarak Mutlu Dent Ağız ve Diş Sağlığı Poliklinikleri ile bir indirim protokolü imzaladı. Anlaşma, Keçiören, Mamak ve Altındağ şubelerini kapsıyor.
 

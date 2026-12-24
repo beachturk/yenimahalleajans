@@ -9,6 +9,13 @@ gorselAra: traditional Turkish music concert
 etiketler: Keçiören, Atatürk, Millî Mücadele, Ankara
 kaynakUrl: https://www.kecioren.bel.tr/ataturkun_ankaraya_gelisinin_107._yili_keciorende_coskuyla_kutlandi-3550-haber.html
 kaynakAd: Keçiören Belediyesi
+gorsel: /img/haber/ataturkun-ankaraya-gelisinin-107-yili-keciorende-coskuyla-kutlandi.jpg
+gorselTemsili: evet
+gorselKaynak: infomatique / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/80824546@N00/6150186350
+gorselYazar: infomatique
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Keçiören Belediyesi’nin açıklamasına göre belediye, Gazi Mustafa Kemal Atatürk’ün Ankara’ya gelişinin 107. yılı dolayısıyla Yunus Emre Kültür ve Sanat Merkezi’nde bir program düzenledi. Etkinliğe yoğun katılım oldu.
 
