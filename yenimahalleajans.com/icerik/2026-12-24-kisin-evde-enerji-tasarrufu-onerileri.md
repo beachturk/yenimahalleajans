@@ -1,10 +1,18 @@
 ---
+tarih: 2026-12-24 10:00
 baslik: Yenimahalle'de kış faturalarını düşürmenin 7 yolu: Evde enerji tasarrufu önerileri
 spot: Kış aylarında doğal gaz ve elektrik faturaları aile bütçesini zorluyor. Konforu azaltmadan enerji tüketimini düşürmeye yardımcı olacak basit önerileri derledik.
 kategori: yasam
 yazar: haber-merkezi
 gorselAlt: Termostatlı radyatör vanası (temsilî)
 etiketler: Yenimahalle, enerji tasarrufu, doğal gaz faturası, kış
+gorsel: /img/haber/kisin-evde-enerji-tasarrufu-onerileri.jpg
+gorselTemsili: evet
+gorselKaynak: DilaverPhoto / Wikimedia Commons (temsili)
+gorselKaynakUrl: https://commons.wikimedia.org/w/index.php?curid=119926399
+gorselYazar: DilaverPhoto
+gorselLisans: CC BY-SA 4.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/4.0/
 ---
 Ankara'nın soğuk kışları, Yenimahalle'deki haneler için ısınma giderlerini yılın en önemli harcama kalemlerinden biri hâline getiriyor. Küçük alışkanlık değişiklikleri ve basit önlemler, hem faturaları hem de enerji israfını azaltmaya yardımcı oluyor.
 
