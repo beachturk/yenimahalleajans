@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif" role="img" aria-label="Yenimahalle&#39;de 25 Aralık 2026 Cuma hava durumu: hafif sağanak, yağış yüzde 85">
+<defs><linearGradient id="g" gradientTransform="rotate(151 .5 .5)"><stop offset="0" stop-color="#4d7c0f"/><stop offset="1" stop-color="#1a2e05"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><circle cx="134" cy="118" r="300" fill="#fff" opacity="0.04"/><circle cx="248" cy="590" r="239" fill="#fff" opacity="0.04"/><circle cx="682" cy="25" r="127" fill="#fff" opacity="0.06"/><circle cx="1130" cy="554" r="230" fill="#fff" opacity="0.04"/><circle cx="718" cy="255" r="219" fill="#fff" opacity="0.08"/>
+<text x="600" y="342.6666666666667" font-size="128" font-weight="900" fill="#fff" fill-opacity=".92" text-anchor="middle" letter-spacing="4">YAŞAM</text>
+<rect x="540" y="382.6666666666667" width="120" height="8" rx="4" fill="#c8102e"/>
+<text x="600" y="442.6666666666667" font-size="26" fill="#fff" fill-opacity=".75" text-anchor="middle">Yenimahalle Ajans · 25 Aralık 2026</text>
+</svg>
