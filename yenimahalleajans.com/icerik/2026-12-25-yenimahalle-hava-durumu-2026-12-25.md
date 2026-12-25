@@ -8,6 +8,13 @@ gorselAlt: Yenimahalle'de 25 Aralık 2026 Cuma hava durumu: hafif sağanak, yağ
 etiketler: Yenimahalle hava durumu, Ankara hava durumu
 slug: yenimahalle-hava-durumu-2026-12-25
 tur: servis
+gorsel: /img/haber/yenimahalle-hava-durumu-2026-12-25.jpg
+gorselTemsili: evet
+gorselKaynak: Jorge Franganillo / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/46191841@N00/8962323012
+gorselYazar: Jorge Franganillo
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Bugün Yenimahalle'de gökyüzü kapalı geçecek gibi görünüyor ve gün boyunca hafif sağanak etkili olabilir. Evden çıkmadan önce hava durumuna bir göz atmanız işinizi kolaylaştırır.
 
