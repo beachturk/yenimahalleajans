@@ -6,6 +6,13 @@ kategori: yasam
 yazar: haber-merkezi
 gorselAlt: Acil durum çantası (temsilî)
 etiketler: Yenimahalle, deprem çantası, afet hazırlığı, AFAD
+gorsel: /img/haber/deprem-cantasi-hazirlama-rehberi.jpg
+gorselTemsili: evet
+gorselKaynak: BOMBMAN / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/99622129@N00/9235413327
+gorselYazar: BOMBMAN
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Türkiye bir deprem ülkesi ve afetlere hazırlıklı olmak, olası bir felaketin etkilerini azaltmanın en etkili yolu. Yenimahalle'de yaşayan ailelerin de evde, iş yerinde ve araçta kolay ulaşılabilecek bir acil durum çantası bulundurması öneriliyor.
 
