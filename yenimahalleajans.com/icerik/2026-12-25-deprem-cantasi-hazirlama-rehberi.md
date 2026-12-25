@@ -1,4 +1,5 @@
 ---
+tarih: 2026-12-25 10:00
 baslik: Yenimahalle'de afete hazırlık: Deprem çantasında neler bulunmalı?
 spot: Afetlerin ilk saatlerinde ihtiyaç duyulacak malzemeleri içeren bir acil durum çantası her evde hazır bulunmalı. Çantaya konulması gerekenleri ve hazırlık adımlarını derledik.
 kategori: yasam
