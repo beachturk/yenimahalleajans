@@ -8,6 +8,13 @@ gorselAlt: Keçiören nöbetçi eczaneler 25 Aralık 2026 Cuma: İşte açık ec
 etiketler: Keçiören nöbetçi eczane, Ankara nöbetçi eczane
 slug: kecioren-nobetci-eczaneler-2026-12-25
 tur: servis
+gorsel: /img/haber/kecioren-nobetci-eczaneler-2026-12-25.jpg
+gorselTemsili: evet
+gorselKaynak: ginnerobot / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/78011127@N00/3790640804
+gorselYazar: ginnerobot
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Cuma akşamı ilaç ihtiyacı olanlar için Keçiören'de üç eczane nöbet tutacak. Hangi eczanenin nerede olduğunu ve nasıl ulaşabileceğinizi aşağıda derledik.
 
