@@ -8,6 +8,13 @@ gorselAlt: Keçiören nöbetçi eczaneler 26 Aralık 2026 Cumartesi: Hangi eczan
 etiketler: Keçiören nöbetçi eczane, Ankara nöbetçi eczane
 slug: kecioren-nobetci-eczaneler-2026-12-26
 tur: servis
+gorsel: /img/haber/kecioren-nobetci-eczaneler-2026-12-26.jpg
+gorselTemsili: evet
+gorselKaynak: roger4336 / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/24736216@N07/8234206135
+gorselYazar: roger4336
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Bu hafta sonu Keçiören'de hangi eczanenin nöbette olduğunu merak edenler için listeyi derledik. Cumartesi günü için nöbet bilgileri, [Ankara Eczacı Odası'nın nöbetçi eczaneler sayfasında](https://www.aeo.org.tr/nobetci-eczaneler) yayımlanan verilere dayanıyor.
 

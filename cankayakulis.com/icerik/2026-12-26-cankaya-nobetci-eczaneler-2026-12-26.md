@@ -8,6 +8,13 @@ gorselAlt: Çankaya'da 26 Aralık 2026 Cumartesi nöbetçi eczaneler: hangi ecza
 etiketler: Çankaya nöbetçi eczane, Ankara nöbetçi eczane
 slug: cankaya-nobetci-eczaneler-2026-12-26
 tur: servis
+gorsel: /img/haber/cankaya-nobetci-eczaneler-2026-12-26.jpg
+gorselTemsili: evet
+gorselKaynak: ginnerobot / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/78011127@N00/3790640804
+gorselYazar: ginnerobot
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Cumartesi günü ilaç ihtiyacınızı Çankaya'da nerede karşılayabileceğinizi bu yazıda topladık. Liste, [Ankara Eczacı Odası](https://www.aeo.org.tr/nobetci-eczaneler) sayfasındaki 26 Aralık 2026 Cumartesi verisine dayanıyor.
 

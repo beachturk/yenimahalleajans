@@ -8,6 +8,13 @@ gorselAlt: Etimesgut'ta 26 Aralık 2026 Cumartesi nöbetçi eczaneler
 etiketler: Etimesgut nöbetçi eczane, Ankara nöbetçi eczane
 slug: etimesgut-nobetci-eczaneler-2026-12-26
 tur: servis
+gorsel: /img/haber/etimesgut-nobetci-eczaneler-2026-12-26.jpg
+gorselTemsili: evet
+gorselKaynak: ginnerobot / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/78011127@N00/3790640804
+gorselYazar: ginnerobot
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Hafta sonu ilaç ihtiyacı olanlar için bugünkü nöbetçi eczaneler belli oldu. Etimesgut'ta 26 Aralık 2026 Cumartesi günü dört eczane nöbet tutacak. Ankara Eczacı Odası'nın [nöbetçi eczaneler sayfasında](https://www.aeo.org.tr/nobetci-eczaneler) yayımladığı listeye göre bu eczaneler gece boyunca hizmet verecek.
 

@@ -8,6 +8,13 @@ gorselAlt: Sincan Nöbetçi Eczaneler 26 Aralık 2026 Cumartesi: Bugün Hangi Ec
 etiketler: Sincan nöbetçi eczane, Ankara nöbetçi eczane
 slug: sincan-nobetci-eczaneler-2026-12-26
 tur: servis
+gorsel: /img/haber/sincan-nobetci-eczaneler-2026-12-26.jpg
+gorselTemsili: evet
+gorselKaynak: ginnerobot / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/78011127@N00/3790640804
+gorselYazar: ginnerobot
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Cumartesi akşamı bir ilaca ihtiyacınız olursa hangi eczanenin açık olduğunu şimdiden bilmek işinizi kolaylaştırır. Sincan'da 26 Aralık 2026 Cumartesi günü nöbet tutan eczaneler aşağıda.
 

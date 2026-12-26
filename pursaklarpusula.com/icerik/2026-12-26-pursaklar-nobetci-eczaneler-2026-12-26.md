@@ -8,6 +8,13 @@ gorselAlt: Pursaklar nöbetçi eczaneler, 26 Aralık 2026 Cumartesi: Ayşenur Ec
 etiketler: Pursaklar nöbetçi eczane, Ankara nöbetçi eczane
 slug: pursaklar-nobetci-eczaneler-2026-12-26
 tur: servis
+gorsel: /img/haber/pursaklar-nobetci-eczaneler-2026-12-26.jpg
+gorselTemsili: evet
+gorselKaynak: ginnerobot / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/78011127@N00/3790640804
+gorselYazar: ginnerobot
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Pursaklar'da 26 Aralık 2026 Cumartesi günü nöbet tutan eczane AYŞENUR ECZANESİ. Eczane Fatih Mahallesi Töre Sokak No:10/C adresinde hizmet veriyor. Tebessüm Aile Sağlık Merkezi'nin karşısında olduğu bilgisi, eczaneyi mahalledeki bu referans noktasından kolayca bulmanızı sağlar.
 

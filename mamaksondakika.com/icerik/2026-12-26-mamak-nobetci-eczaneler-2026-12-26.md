@@ -8,6 +8,13 @@ gorselAlt: Mamak Nöbetçi Eczaneler: 26 Aralık 2026 Cumartesi Açık Olanlar
 etiketler: Mamak nöbetçi eczane, Ankara nöbetçi eczane
 slug: mamak-nobetci-eczaneler-2026-12-26
 tur: servis
+gorsel: /img/haber/mamak-nobetci-eczaneler-2026-12-26.jpg
+gorselTemsili: evet
+gorselKaynak: ginnerobot / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/78011127@N00/3790640804
+gorselYazar: ginnerobot
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Mamak'ta gece ilaç ihtiyacı olanlar için bugün iki eczane nöbette. Adreslerini, telefonlarını ve hangi noktaya yakın olduklarını aşağıda bulabilirsiniz.
 
