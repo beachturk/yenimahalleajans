@@ -8,6 +8,13 @@ gorselAlt: Yenimahalle'de 26 Aralık 2026 Cumartesi hava durumu: hafif sağanak 
 etiketler: Yenimahalle hava durumu, Ankara hava durumu
 slug: yenimahalle-hava-durumu-2026-12-26
 tur: servis
+gorsel: /img/haber/yenimahalle-hava-durumu-2026-12-26.jpg
+gorselTemsili: evet
+gorselKaynak: Jorge Franganillo / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/46191841@N00/8951153711
+gorselYazar: Jorge Franganillo
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Hafta sonunun ilk gününde Yenimahalle'yi hafif sağanak yağış karşılayacak. Gün içinde en düşük sıcaklık 3, en yüksek sıcaklık 12 derece olarak bekleniyor. Yağış ihtimali yüzde 13 seviyesinde, rüzgârın en yüksek hızı ise saatte 6 kilometre. Yani hava genel olarak sakin, ama ıslak ve serin geçecek.
 
