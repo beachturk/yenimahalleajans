@@ -8,6 +8,13 @@ gorselAlt: Yenimahalle hava durumu 27 Aralık 2026 Pazar: yağmurlu ve serin bir
 etiketler: Yenimahalle hava durumu, Ankara hava durumu
 slug: yenimahalle-hava-durumu-2026-12-27
 tur: servis
+gorsel: /img/haber/yenimahalle-hava-durumu-2026-12-27.jpg
+gorselTemsili: evet
+gorselKaynak: Christopher Crouzet / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/25338288@N05/15354470390
+gorselYazar: Christopher Crouzet
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Pazar günü Yenimahalle'yi hafif yağmur karşılıyor ve yağış ihtimali yüzde 98 olarak görünüyor. Gün boyunca hava serin kalacak.
 
