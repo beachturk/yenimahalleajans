@@ -8,6 +8,13 @@ gorselAlt: Yenimahalle'de Nöbetçi Eczaneler: 28 Aralık 2026 Pazartesi
 etiketler: Yenimahalle nöbetçi eczane, Ankara nöbetçi eczane
 slug: yenimahalle-nobetci-eczaneler-2026-12-28
 tur: servis
+gorsel: /img/haber/yenimahalle-nobetci-eczaneler-2026-12-28.jpg
+gorselTemsili: evet
+gorselKaynak: Roman Harak / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/51812388@N02/5024373734
+gorselYazar: Roman Harak
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Hafta başında ilaç ihtiyacınız çıkarsa Yenimahalle'de bugün nöbet tutan altı eczane hizmet verecek. Nöbet saatleri genellikle akşam 19.00'da başlayıp ertesi sabah 08.30'a kadar sürüyor. Aşağıda eczanelerin adreslerini ve telefonlarını bulabilirsiniz.
 
