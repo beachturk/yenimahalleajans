@@ -9,6 +9,13 @@ gorselAra: traditional Turkish music concert
 etiketler: Etimesgut, Ankara, Atatürk, anma programı, Etimesgut Belediyesi
 kaynakUrl: https://www.etimesgut.bel.tr/haber/ataturkun-ankaraya-gelisinin-107-yil-donumu-anma-programiyla-anildi
 kaynakAd: Etimesgut Belediyesi
+gorsel: /img/haber/etimesgutta-ataturkun-ankaraya-gelisinin-107-yili-anma-programiyla-anildi.jpg
+gorselTemsili: evet
+gorselKaynak: infomatique / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/80824546@N00/6150186350
+gorselYazar: infomatique
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Etimesgut Belediyesi'nin açıklamasına göre, Gazi Mustafa Kemal Atatürk'ün Ankara'ya gelişinin 107. yıl dönümü dolayısıyla 100. Yıl Cumhuriyet Kültür Merkezi'nde bir anma programı düzenlendi. Programa vatandaşlar yoğun ilgi gösterdi.
 

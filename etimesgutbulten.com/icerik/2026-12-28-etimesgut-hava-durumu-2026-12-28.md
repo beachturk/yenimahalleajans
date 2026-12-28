@@ -8,6 +8,13 @@ gorselAlt: Etimesgut Hava Durumu 28 Aralık 2026 Pazartesi: Yağmur Ağırlıkl�
 etiketler: Etimesgut hava durumu, Ankara hava durumu
 slug: etimesgut-hava-durumu-2026-12-28
 tur: servis
+gorsel: /img/haber/etimesgut-hava-durumu-2026-12-28.jpg
+gorselTemsili: evet
+gorselKaynak: Jorge Franganillo / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/46191841@N00/8962323012
+gorselYazar: Jorge Franganillo
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Etimesgut'ta bugün gökyüzü kapalı ve hafif yağmurlu geçecek. Gün içinde en düşük sıcaklık 5, en yüksek sıcaklık 8 derece olarak bekleniyor. Yağış ihtimali yüzde 93 ile oldukça yüksek. Rüzgârın en yüksek hızı saatte 6 kilometre olarak öngörülüyor, yani hava sakin görünüyor. Yine de ince bir mont ya da kalın bir kazak işinizi görür.
 
