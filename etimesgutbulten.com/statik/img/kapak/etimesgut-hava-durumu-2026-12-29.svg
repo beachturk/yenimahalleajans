@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif" role="img" aria-label="Etimesgut Hava Durumu: 29 Aralık 2026 Salı, Hafif Yağmurlu ve Serin Gün">
+<defs><linearGradient id="g" gradientTransform="rotate(34 .5 .5)"><stop offset="0" stop-color="#4d7c0f"/><stop offset="1" stop-color="#1a2e05"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect x="974" y="-200" width="87" height="1200" fill="#fff" opacity="0.03" transform="rotate(34 974 0)"/><rect x="1105" y="-200" width="43" height="1200" fill="#fff" opacity="0.07" transform="rotate(43 1105 0)"/><rect x="130" y="-200" width="75" height="1200" fill="#fff" opacity="0.03" transform="rotate(28 130 0)"/><rect x="94" y="-200" width="65" height="1200" fill="#fff" opacity="0.04" transform="rotate(40 94 0)"/><rect x="533" y="-200" width="136" height="1200" fill="#fff" opacity="0.04" transform="rotate(35 533 0)"/><rect x="920" y="-200" width="141" height="1200" fill="#fff" opacity="0.07" transform="rotate(36 920 0)"/><rect x="923" y="-200" width="87" height="1200" fill="#fff" opacity="0.04" transform="rotate(28 923 0)"/>
+<text x="600" y="342.6666666666667" font-size="128" font-weight="900" fill="#fff" fill-opacity=".92" text-anchor="middle" letter-spacing="4">YAŞAM</text>
+<rect x="540" y="382.6666666666667" width="120" height="8" rx="4" fill="#0a74c9"/>
+<text x="600" y="442.6666666666667" font-size="26" fill="#fff" fill-opacity=".75" text-anchor="middle">Etimesgut Bülten · 29 Aralık 2026</text>
+</svg>
