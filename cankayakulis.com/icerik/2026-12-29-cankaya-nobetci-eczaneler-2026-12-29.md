@@ -8,6 +8,13 @@ gorselAlt: Çankaya nöbetçi eczaneler 29 Aralık 2026 Salı: Bu gece hangi ecz
 etiketler: Çankaya nöbetçi eczane, Ankara nöbetçi eczane
 slug: cankaya-nobetci-eczaneler-2026-12-29
 tur: servis
+gorsel: /img/haber/cankaya-nobetci-eczaneler-2026-12-29.jpg
+gorselTemsili: evet
+gorselKaynak: roger4336 / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/24736216@N07/8234206135
+gorselYazar: roger4336
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Akşam saatlerinde ilaç ihtiyacı çıkan Çankaya sakinleri için bugünkü nöbetçi eczaneler belli oldu. Liste, Ankara Eczacı Odası'nın nöbetçi eczane sayfasındaki verilere dayanıyor.
 

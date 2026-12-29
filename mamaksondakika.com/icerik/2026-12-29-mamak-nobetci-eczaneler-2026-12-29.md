@@ -8,6 +8,13 @@ gorselAlt: Mamak Nöbetçi Eczaneler: 29 Aralık 2026 Salı Günü Hangi Eczane 
 etiketler: Mamak nöbetçi eczane, Ankara nöbetçi eczane
 slug: mamak-nobetci-eczaneler-2026-12-29
 tur: servis
+gorsel: /img/haber/mamak-nobetci-eczaneler-2026-12-29.jpg
+gorselTemsili: evet
+gorselKaynak: roger4336 / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/24736216@N07/8234206135
+gorselYazar: roger4336
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Mamak'ta bu akşam nöbet için hangi eczanenin kapısının açık olacağını merak edenlere yanıt veriyoruz. Salı günü iki eczane nöbet tutuyor. Nöbetler akşam 19.00'da başlayıp ertesi sabah 08.30'a kadar sürecek.
 

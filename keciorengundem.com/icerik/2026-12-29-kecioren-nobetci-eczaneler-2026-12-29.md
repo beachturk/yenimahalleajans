@@ -8,6 +8,13 @@ gorselAlt: Keçiören'de 29 Aralık 2026 Salı nöbetçi eczaneler: adres ve tel
 etiketler: Keçiören nöbetçi eczane, Ankara nöbetçi eczane
 slug: kecioren-nobetci-eczaneler-2026-12-29
 tur: servis
+gorsel: /img/haber/kecioren-nobetci-eczaneler-2026-12-29.jpg
+gorselTemsili: evet
+gorselKaynak: octal / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/70594506@N00/493109409
+gorselYazar: octal
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Keçiören'de bugün, 29 Aralık 2026 Salı günü, beş eczane nöbet tutuyor. Nöbetler genellikle akşam 19.00'da başlayıp ertesi sabah 08.30'a kadar sürüyor. Ankara Eczacı Odası'nın [nöbetçi eczaneler sayfasında](https://www.aeo.org.tr/nobetci-eczaneler) yer alan listeye göre bugünkü nöbetçi eczaneler şunlar.
 

@@ -8,6 +8,13 @@ gorselAlt: Gölbaşı'da 29 Aralık 2026 Salı Nöbetçi Eczane: Bugün Hangi Ec
 etiketler: Gölbaşı nöbetçi eczane, Ankara nöbetçi eczane
 slug: golbasi-nobetci-eczaneler-2026-12-29
 tur: servis
+gorsel: /img/haber/golbasi-nobetci-eczaneler-2026-12-29.jpg
+gorselTemsili: evet
+gorselKaynak: roger4336 / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/24736216@N07/8234206135
+gorselYazar: roger4336
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Gece saatlerinde ilaç ihtiyacı çıktığında akla ilk gelen soru, nöbetçi eczanenin nerede olduğudur. Bugün Gölbaşı'da bu görevi tek bir eczane üstleniyor.
 

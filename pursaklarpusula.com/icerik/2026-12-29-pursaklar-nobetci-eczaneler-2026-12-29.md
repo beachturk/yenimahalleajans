@@ -8,6 +8,13 @@ gorselAlt: Pursaklar'da 29 Aralık 2026 Salı nöbetçi eczane: Şahin Eczanesi
 etiketler: Pursaklar nöbetçi eczane, Ankara nöbetçi eczane
 slug: pursaklar-nobetci-eczaneler-2026-12-29
 tur: servis
+gorsel: /img/haber/pursaklar-nobetci-eczaneler-2026-12-29.jpg
+gorselTemsili: evet
+gorselKaynak: roger4336 / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/24736216@N07/8234206135
+gorselYazar: roger4336
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Pursaklar'da akşam olunca akla ilk gelen soru çoğu zaman aynıdır: ilaç lazım olduğunda hangi eczane açık? 29 Aralık 2026 Salı günü için listede tek bir eczane yer alıyor.
 

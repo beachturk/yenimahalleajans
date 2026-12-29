@@ -8,6 +8,13 @@ gorselAlt: Sincan'da 29 Aralık 2026 Salı nöbetçi eczaneler: Bugün hangileri
 etiketler: Sincan nöbetçi eczane, Ankara nöbetçi eczane
 slug: sincan-nobetci-eczaneler-2026-12-29
 tur: servis
+gorsel: /img/haber/sincan-nobetci-eczaneler-2026-12-29.jpg
+gorselTemsili: evet
+gorselKaynak: roger4336 / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/24736216@N07/8234206135
+gorselYazar: roger4336
+gorselLisans: CC BY-SA 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by-sa/2.0/
 ---
 Akşam saatlerinde ilaç ihtiyacı çıkan Sincan sakinleri için bugünün nöbetçi eczaneleri belli oldu. Aşağıda her eczanenin adresini, telefonunu ve dikkat etmeniz gereken notları bulabilirsiniz.
 
