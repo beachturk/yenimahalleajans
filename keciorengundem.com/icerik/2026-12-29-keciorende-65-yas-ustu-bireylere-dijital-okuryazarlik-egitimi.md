@@ -9,6 +9,13 @@ gorselAra: senior digital literacy class
 etiketler: Keçiören, dijital okuryazarlık, yaşlı bireyler, e-Devlet, siber güvenlik
 kaynakUrl: https://www.kecioren.bel.tr/keciorende_65_yas_ustu_bireylere_yonelik_dijital_okuryazarlik_egitimi_duzenlendi-3554-haber.html
 kaynakAd: Keçiören Belediyesi
+gorsel: /img/haber/keciorende-65-yas-ustu-bireylere-dijital-okuryazarlik-egitimi.jpg
+gorselTemsili: evet
+gorselKaynak: Rawpixel Ltd / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/147875007@N03/40640189245
+gorselYazar: Rawpixel Ltd
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Keçiören Belediyesi’nin açıklamasına göre belediye, Aile ve Sosyal Hizmetler Bakanlığı Yaşlı Politikaları Genel Müdürlüğü ve Yaşlılık Platformu ile birlikte 65 yaş ve üzeri bireylere yönelik bir dijital okuryazarlık eğitim programı düzenledi.
 
