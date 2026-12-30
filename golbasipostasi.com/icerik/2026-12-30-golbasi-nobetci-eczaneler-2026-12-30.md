@@ -8,6 +8,13 @@ gorselAlt: Gölbaşı'da bugün nöbetçi eczane: 30 Aralık 2026 Çarşamba, Se
 etiketler: Gölbaşı nöbetçi eczane, Ankara nöbetçi eczane
 slug: golbasi-nobetci-eczaneler-2026-12-30
 tur: servis
+gorsel: /img/haber/golbasi-nobetci-eczaneler-2026-12-30.jpg
+gorselTemsili: evet
+gorselKaynak: octal / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/70594506@N00/493109409
+gorselYazar: octal
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Yılın son çarşambası olan bugün Gölbaşı'da eczaneye ihtiyacınız olursa, nöbet listesinde yalnızca tek bir eczane yer alıyor. Yolunuzu planlarken bu adresi akılda tutmanız işinizi kolaylaştırır.
 

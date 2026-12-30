@@ -8,6 +8,13 @@ gorselAlt: Keçiören hava durumu 30 Aralık 2026 Çarşamba: Gece don riski var
 etiketler: Keçiören hava durumu, Ankara hava durumu
 slug: kecioren-hava-durumu-2026-12-30
 tur: servis
+gorsel: /img/haber/kecioren-hava-durumu-2026-12-30.jpg
+gorselTemsili: evet
+gorselKaynak: Ömer Ünlü / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/55293400@N07/15697685554
+gorselYazar: Ömer Ünlü
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Yılın son günlerinden birinde Keçiören'de hava parçalı bulutlu ve soğuk geçecek. Gün boyunca en düşük sıcaklık -1, en yüksek sıcaklık 3 derece olarak bekleniyor.
 

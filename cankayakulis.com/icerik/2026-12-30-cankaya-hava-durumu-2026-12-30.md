@@ -8,6 +8,13 @@ gorselAlt: Çankaya'da 30 Aralık 2026 Çarşamba hava durumu: Parçalı bulutlu
 etiketler: Çankaya hava durumu, Ankara hava durumu
 slug: cankaya-hava-durumu-2026-12-30
 tur: servis
+gorsel: /img/haber/cankaya-hava-durumu-2026-12-30.jpg
+gorselTemsili: evet
+gorselKaynak: Ömer Ünlü / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/55293400@N07/15697685554
+gorselYazar: Ömer Ünlü
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Çankaya'da yeni güne yağışsız ama soğuk bir tablo hakim. Bugün gökyüzü parçalı bulutlu olacak; gün içinde en düşük sıcaklık 0, en yüksek sıcaklık 4 derece bekleniyor. Yağış ihtimali yüzde 3 ile çok düşük, rüzgârın en yüksek hızı ise saatte 9 kilometre olarak öngörülüyor.
 

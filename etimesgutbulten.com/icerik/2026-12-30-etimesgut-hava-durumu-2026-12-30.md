@@ -8,6 +8,13 @@ gorselAlt: Etimesgut'ta Sisli Hava: 30 Aralık 2026 Çarşamba Hava Durumu
 etiketler: Etimesgut hava durumu, Ankara hava durumu
 slug: etimesgut-hava-durumu-2026-12-30
 tur: servis
+gorsel: /img/haber/etimesgut-hava-durumu-2026-12-30.jpg
+gorselTemsili: evet
+gorselKaynak: Ömer Ünlü / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/55293400@N07/15697685554
+gorselYazar: Ömer Ünlü
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Sabah saatlerinde sis, Etimesgut'un çoğu noktasında görüş mesafesini düşürecek. Gün boyunca hava sisli seyredecek; en düşük sıcaklık -1, en yüksek sıcaklık 5 derece olarak bekleniyor. Yağış ihtimali yüzde 0, rüzgârın en yüksek hızı ise saatte 8 kilometre. Bugün şemsiyeden çok görüş mesafesine dikkat etmek gerekiyor.
 

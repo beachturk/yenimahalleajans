@@ -8,6 +8,13 @@ gorselAlt: Pursaklar Hava Durumu: 30 Aralık 2026 Çarşamba, Parçalı Bulutlu 
 etiketler: Pursaklar hava durumu, Ankara hava durumu
 slug: pursaklar-hava-durumu-2026-12-30
 tur: servis
+gorsel: /img/haber/pursaklar-hava-durumu-2026-12-30.jpg
+gorselTemsili: evet
+gorselKaynak: Ömer Ünlü / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/55293400@N07/15697685554
+gorselYazar: Ömer Ünlü
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Pursaklar'da bugün gökyüzü parçalı bulutlu, yağmur beklenmiyor; ama gece ve sabah saatlerinde hava soğuk olacak.
 
