@@ -8,6 +8,13 @@ gorselAlt: Yenimahalle hava durumu 30 Aralık 2026 Çarşamba: kapalı, 0 ile 4 
 etiketler: Yenimahalle hava durumu, Ankara hava durumu
 slug: yenimahalle-hava-durumu-2026-12-30
 tur: servis
+gorsel: /img/haber/yenimahalle-hava-durumu-2026-12-30.jpg
+gorselTemsili: evet
+gorselKaynak: Ömer Ünlü / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/55293400@N07/15697685554
+gorselYazar: Ömer Ünlü
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Yenimahalle'de bugün gökyüzü kapalı seyredecek. Gün boyunca en düşük sıcaklık 0, en yüksek sıcaklık 4 derece olarak bekleniyor. Yağış ihtimali yüzde 0, rüzgârın en yüksek hızı ise saatte 8 kilometre.
 
