@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif" role="img" aria-label="Keçiören hava durumu 30 Aralık 2026 Çarşamba: Gece don riski var">
+<defs><linearGradient id="g" gradientTransform="rotate(75 .5 .5)"><stop offset="0" stop-color="#4d7c0f"/><stop offset="1" stop-color="#1a2e05"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect x="791" y="-200" width="125" height="1200" fill="#fff" opacity="0.06" transform="rotate(41 791 0)"/><rect x="866" y="-200" width="97" height="1200" fill="#fff" opacity="0.07" transform="rotate(34 866 0)"/><rect x="-86" y="-200" width="122" height="1200" fill="#fff" opacity="0.05" transform="rotate(47 -86 0)"/><rect x="455" y="-200" width="122" height="1200" fill="#fff" opacity="0.04" transform="rotate(40 455 0)"/><rect x="-74" y="-200" width="123" height="1200" fill="#fff" opacity="0.08" transform="rotate(20 -74 0)"/><rect x="1044" y="-200" width="114" height="1200" fill="#fff" opacity="0.03" transform="rotate(33 1044 0)"/><rect x="867" y="-200" width="103" height="1200" fill="#fff" opacity="0.07" transform="rotate(22 867 0)"/>
+<text x="600" y="342.6666666666667" font-size="128" font-weight="900" fill="#fff" fill-opacity=".92" text-anchor="middle" letter-spacing="4">YAŞAM</text>
+<rect x="540" y="382.6666666666667" width="120" height="8" rx="4" fill="#8c1c13"/>
+<text x="600" y="442.6666666666667" font-size="26" fill="#fff" fill-opacity=".75" text-anchor="middle">Keçiören Gündem · 30 Aralık 2026</text>
+</svg>
