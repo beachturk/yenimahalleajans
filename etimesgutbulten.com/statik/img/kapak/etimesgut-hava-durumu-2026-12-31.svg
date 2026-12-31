@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif" role="img" aria-label="Etimesgut&#39;ta Hava Durumu: 31 Aralık 2026 Perşembe, Sisli ve Soğuk Bir Gün">
+<defs><linearGradient id="g" gradientTransform="rotate(315 .5 .5)"><stop offset="0" stop-color="#4d7c0f"/><stop offset="1" stop-color="#1a2e05"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><circle cx="218" cy="645" r="93" fill="#fff" opacity="0.04"/><circle cx="720" cy="99" r="286" fill="#fff" opacity="0.05"/><circle cx="196" cy="436" r="279" fill="#fff" opacity="0.06"/><circle cx="337" cy="142" r="287" fill="#fff" opacity="0.07"/><circle cx="86" cy="89" r="115" fill="#fff" opacity="0.04"/>
+<text x="600" y="342.6666666666667" font-size="128" font-weight="900" fill="#fff" fill-opacity=".92" text-anchor="middle" letter-spacing="4">YAŞAM</text>
+<rect x="540" y="382.6666666666667" width="120" height="8" rx="4" fill="#0a74c9"/>
+<text x="600" y="442.6666666666667" font-size="26" fill="#fff" fill-opacity=".75" text-anchor="middle">Etimesgut Bülten · 31 Aralık 2026</text>
+</svg>
