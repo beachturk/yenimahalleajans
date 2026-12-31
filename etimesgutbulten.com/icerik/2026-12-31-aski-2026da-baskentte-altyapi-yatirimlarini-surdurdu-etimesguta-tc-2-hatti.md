@@ -9,6 +9,13 @@ gorselAra: water treatment plant
 etiketler: Etimesgut, ASKİ, içme suyu, altyapı, Ankara Büyükşehir Belediyesi
 kaynakUrl: https://www.ankara.bel.tr/haberler/2026-da-baskentin-altyapisina-dev-yatirimlar-aski-den-kesintisiz-icme-suyu-ve-guclu-altyapi-18650
 kaynakAd: Ankara Büyükşehir Belediyesi
+gorsel: /img/haber/aski-2026da-baskentte-altyapi-yatirimlarini-surdurdu-etimesguta-tc-2-hatti.jpg
+gorselTemsili: evet
+gorselKaynak: Omer Unlu from Ankara, Turkey / Wikimedia Commons (temsili)
+gorselKaynakUrl: https://commons.wikimedia.org/w/index.php?curid=69458847
+gorselYazar: Omer Unlu from Ankara, Turkey
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Ankara Büyükşehir Belediyesi'nin açıklamasına göre, ASKİ Genel Müdürlüğü 2026 yılında Başkent'in içme suyu arz güvenliğini güçlendirmek, atık su altyapısını yenilemek ve sel riskini azaltmak amacıyla yatırımlarını sürdürdü.
 
