@@ -9,6 +9,13 @@ gorselAra: construction site halted
 etiketler: Keçiören, Ufuktepe Mahallesi, yapı tatil zaptı, imar
 kaynakUrl: https://www.kecioren.bel.tr/ilcemiz_imarin_31233_ada_6_parseli_ve_ufuktepe_mahallesi_bilirler_sokak_no__3_adresinde_bulunan_bina_icin_20260253_sayi_ve_16.11.2026_tarihli_yapi_tatil_zapti_duzenlenmis_olup_27.11.2026_tari-695-duyuru.html
 kaynakAd: Keçiören Belediyesi
+gorsel: /img/haber/keciorende-ufuktepedeki-bir-binaya-yapi-tatil-zapti-27-kasimda-asildi.jpg
+gorselTemsili: evet
+gorselKaynak: jurvetson / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/44124348109@N01/6193748271
+gorselYazar: jurvetson
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Keçiören Belediyesi'nin duyurusuna göre, Ufuktepe Mahallesi Bilirler Sokak No: 3 adresindeki bina için yapı tatil zaptı düzenlendi. Zaptın sayısı 20260253, tarihi ise 16 Kasım 2026.
 

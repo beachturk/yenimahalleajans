@@ -8,6 +8,13 @@ gorselAlt: Gölbaşı'nda 31 Aralık 2026 Perşembe hava durumu: parçalı bulut
 etiketler: Gölbaşı hava durumu, Ankara hava durumu
 slug: golbasi-hava-durumu-2026-12-31
 tur: servis
+gorsel: /img/haber/golbasi-hava-durumu-2026-12-31.jpg
+gorselTemsili: evet
+gorselKaynak: Jorge Franganillo / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/46191841@N00/8962323012
+gorselYazar: Jorge Franganillo
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Yılın son gününde Gölbaşı'nda gökyüzü parçalı bulutlu seyredecek. Gün içinde termometreler en düşük -3, en yüksek 4 dereceyi gösterecek. Yağış ihtimali yüzde 0 görünüyor, rüzgârın en yüksek hızı ise saatte 5 kilometre olarak tahmin ediliyor. Yani hava genel olarak sakin.
 

@@ -8,6 +8,13 @@ gorselAlt: Keçiören hava durumu 31 Aralık 2026 Perşembe: Parçalı bulutlu, 
 etiketler: Keçiören hava durumu, Ankara hava durumu
 slug: kecioren-hava-durumu-2026-12-31
 tur: servis
+gorsel: /img/haber/kecioren-hava-durumu-2026-12-31.jpg
+gorselTemsili: evet
+gorselKaynak: Jorge Franganillo / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/46191841@N00/8962323012
+gorselYazar: Jorge Franganillo
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Yeni yılın son gününe parçalı bulutlu bir gökyüzüyle giriyoruz. Keçiören'de gün boyunca bulutlar aralıklı olacak, ancak yağış ihtimali yüzde 0 görünüyor. Yani kuru bir gün bekleniyor; şemsiyeyi bugün evde bırakabilirsiniz.
 
