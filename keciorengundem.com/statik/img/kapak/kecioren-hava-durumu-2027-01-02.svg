@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI,Roboto,Arial,sans-serif" role="img" aria-label="Keçiören&#39;de 2 Ocak 2027 Cumartesi hava durumu: Kapalı, 0-5 derece">
+<defs><linearGradient id="g" gradientTransform="rotate(282 .5 .5)"><stop offset="0" stop-color="#4d7c0f"/><stop offset="1" stop-color="#1a2e05"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><circle cx="581" cy="3" r="77" fill="#fff" opacity="0.05"/><circle cx="986" cy="435" r="304" fill="#fff" opacity="0.07"/><circle cx="406" cy="664" r="124" fill="#fff" opacity="0.08"/><circle cx="187" cy="600" r="93" fill="#fff" opacity="0.06"/><circle cx="1008" cy="127" r="300" fill="#fff" opacity="0.06"/>
+<text x="600" y="342.6666666666667" font-size="128" font-weight="900" fill="#fff" fill-opacity=".92" text-anchor="middle" letter-spacing="4">YAŞAM</text>
+<rect x="540" y="382.6666666666667" width="120" height="8" rx="4" fill="#8c1c13"/>
+<text x="600" y="442.6666666666667" font-size="26" fill="#fff" fill-opacity=".75" text-anchor="middle">Keçiören Gündem · 2 Ocak 2027</text>
+</svg>
