@@ -8,6 +8,13 @@ gorselAlt: Sincan nöbetçi eczaneler 2 Ocak 2027 Cumartesi: Bugün hangi eczane
 etiketler: Sincan nöbetçi eczane, Ankara nöbetçi eczane
 slug: sincan-nobetci-eczaneler-2027-01-02
 tur: servis
+gorsel: /img/haber/sincan-nobetci-eczaneler-2027-01-02.jpg
+gorselTemsili: evet
+gorselKaynak: ccPixs.com / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/86530412@N02/8265405611
+gorselYazar: ccPixs.com
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Hafta sonunun ilk cumartesisinde ilaç ihtiyacı çıkarsa nereye gideceğinizi merak ediyorsanız, bugünkü nöbetçi eczaneleri sizin için derledik.
 

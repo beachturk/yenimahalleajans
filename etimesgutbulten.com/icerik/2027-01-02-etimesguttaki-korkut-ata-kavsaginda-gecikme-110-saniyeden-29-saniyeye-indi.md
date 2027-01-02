@@ -9,6 +9,13 @@ gorselAra: city traffic intersection
 etiketler: Etimesgut, Ankara Büyükşehir Belediyesi, trafik, yapay zekâ, akıllı ulaşım
 kaynakUrl: https://www.ankara.bel.tr/haberler/baskent-ulasiminda-yapay-zeka-destekli-donem-18654
 kaynakAd: Ankara Büyükşehir Belediyesi
+gorsel: /img/haber/etimesguttaki-korkut-ata-kavsaginda-gecikme-110-saniyeden-29-saniyeye-indi.jpg
+gorselTemsili: evet
+gorselKaynak: thienzieyung / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/26978304@N08/7156187749
+gorselYazar: thienzieyung
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Belediyenin web sitesinde yer alan açıklamaya göre Ulaşım Daire Başkanlığı, 2026 yılında trafik akışını iyileştirmek ve yol güvenliğini artırmak amacıyla çok sayıda çalışmayı hayata geçirdi.
 

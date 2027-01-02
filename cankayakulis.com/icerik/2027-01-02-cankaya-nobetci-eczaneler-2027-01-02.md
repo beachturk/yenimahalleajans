@@ -8,6 +8,13 @@ gorselAlt: Çankaya'da 2 Ocak 2027 Cumartesi nöbetçi eczaneler: işte liste
 etiketler: Çankaya nöbetçi eczane, Ankara nöbetçi eczane
 slug: cankaya-nobetci-eczaneler-2027-01-02
 tur: servis
+gorsel: /img/haber/cankaya-nobetci-eczaneler-2027-01-02.jpg
+gorselTemsili: evet
+gorselKaynak: ccPixs.com / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/86530412@N02/8265405611
+gorselYazar: ccPixs.com
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Cumartesi akşamı bir ilaç ihtiyacı çıkarsa ne yapacağınızı şimdiden planlamak işinizi kolaylaştırır. Çankaya'da bugün nöbet tutan eczaneler aşağıda.
 

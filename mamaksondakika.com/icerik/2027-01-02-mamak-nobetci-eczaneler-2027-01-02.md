@@ -8,6 +8,13 @@ gorselAlt: Mamak'ta bugün nöbetçi eczaneler: 2 Ocak 2027 Cumartesi
 etiketler: Mamak nöbetçi eczane, Ankara nöbetçi eczane
 slug: mamak-nobetci-eczaneler-2027-01-02
 tur: servis
+gorsel: /img/haber/mamak-nobetci-eczaneler-2027-01-02.jpg
+gorselTemsili: evet
+gorselKaynak: ccPixs.com / Flickr (temsili)
+gorselKaynakUrl: https://www.flickr.com/photos/86530412@N02/8265405611
+gorselYazar: ccPixs.com
+gorselLisans: CC BY 2.0
+gorselLisansUrl: https://creativecommons.org/licenses/by/2.0/
 ---
 Cumartesi günü ilaç ihtiyacı olanlar için Mamak'ta üç eczane nöbette. Hangi eczanenin nerede olduğunu ve iletişim bilgilerini aşağıda bulabilirsiniz.
 
